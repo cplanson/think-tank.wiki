@@ -243,7 +243,10 @@ Comme vous le voyez, le squelette est plutôt complet. On parlera du e2e dans un
 
 Maintenant que le projet est mis en place, deux petites commandes toutes simples et la webapp sera en vie !
 
-Avant de pouvoir exécuter la webapp, il faut lancer le serveur mongoDB. Une chose à savoir est que MongoDB a besoin d'un répertoire pour pouvoir écrire les données. Par défaut, ce répertoire n'existe pas et il est nécessaire de le créé en exécutant : 
+Avant de pouvoir exécuter la webapp, il faut installer et lancer le serveur mongoDB. 
+Pour l'installation de MongoDB, ça se passe [ici](http://www.mongodb.org/downloads).
+
+Une chose à savoir est que MongoDB a besoin d'un répertoire pour pouvoir écrire les données. Par défaut, ce répertoire n'existe pas et il est nécessaire de le créé en exécutant : 
 
 <pre>
 mkdir -p /data/db
