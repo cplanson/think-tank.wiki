@@ -14,10 +14,11 @@ Attention, l'installation est complexe :
 3. C'est bon
 
 # Mise en place d'un répertoire Vagrant
-
-`mkdir vagrant_test`
-`cd vagrant_test`
-`vagrant init`
+<pre>
+mkdir vagrant_test
+cd vagrant_test
+vagrant init
+</pre>
 Et voilà, votre dossier "vagrant_test" contient maintenant un fichier de config _Vagrantfile_ contenant la plupart des instructions de base de déploiement d'une VM, commentées. À nous de modifier ce fichier pour préciser notre installation.
 
 # Sélection d'une "Box"
