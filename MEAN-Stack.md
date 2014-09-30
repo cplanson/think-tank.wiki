@@ -78,7 +78,8 @@ J'ai parlé des générateurs Yeoman tout à l'heure. L'avantage de ces derniers
 Comme on peut le voir, il s'agit d'un package NodeJS (= module) et est donc sur le site du gestionnaire de module de NodeJS : NPM. Le module peut ainsi s'installer en utiliant NPM (la commande _npm install generator-angular-fullstack_ permet de le faire), ou encore mieux: Yeoman propose d'installer le paquet directement dans ses propres sources. L'intérêt est de regrouper tous les générateurs dans Yeoman.
 
 # Plate-forme d'hébergement de la webapp
-*Où déployer notre code pour pouvoir le rendre accessible sur le net ?*
+
+#### Où déployer notre code pour pouvoir le rendre accessible sur le net ? ####
 
 C'est sur une plateforme appelée PaaS que l'on va pouvoir le faire. Il s'agit d'une technologie basée sur le Cloud, et qui permet d'exécuter une application web.
 
@@ -138,5 +139,4 @@ On formate la réponse du serveur (HTTP code 200 : réponse OK, Type de contenu 
 Pour exécuter le serveur, c'est très simple : node server.js
 
 Et voilàààà ! Vous avez créé votre serveur, accessible sur localhost:1337
-
 
