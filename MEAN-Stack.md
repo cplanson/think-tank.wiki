@@ -99,7 +99,7 @@ Pour déployer une application dans l'instance créée, il suffit de télécharg
 [Tuto](http://webiose.com/2014/07/tuto-deployer-gratuitement-votre-application-node-js-avec-openshift/)
 
 # Exemple de création et de déploiement d'une stack MEAN
-## Premiers pas avec Node.Js
+## Premiers pas avec NodeJS
 Nous y voilà !
 
 Avant de commercer à pondre du code comme des grosses brutasses, il faut d'abord qu'on mette les choses au clair :) Prendre en main Node est aussi aisé que de faire du rodéo tout en étant bourré. Je plaisante bien sur, mais la techno est _compliquée_. Si vous n'êtes pas très à l'aise avec JavaScript, vous comprendrez quand même l'exemple, mais pour bosser sur un vrai projet autour d'une MEAN Stack, vous allez en chier :)
@@ -107,6 +107,7 @@ Avant de commercer à pondre du code comme des grosses brutasses, il faut d'abor
 Si vous ne savez pas ce que sont la programmation asynchrone, les closures ou la programmation orientée prototype, je vous conseille fortement de passer du temps à comprendre ces concepts. Bref, vous l'aurez compris, Node c'est du JavaScript "avancé".
 
 Tout d'abord, installons Node ! Allons sur la page du site : http://nodejs.org
+
 Au passage, c'est évidemment compatible OSX/Linux/Windows, et peu importe l'architecture utilisée (x86, x64).
 
 Une fois que c'est installé, lancez une invite de commande, et tapez node -v
