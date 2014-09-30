@@ -140,3 +140,81 @@ Pour exécuter le serveur, c'est très simple : node server.js
 
 Et voilàààà ! Vous avez créé votre serveur, accessible sur localhost:1337
 
+Dans l'idéal, je voudrais passer du temps à vous expliquer un certain nombre de choses sur NodeJS, mais je pense qu'il est préférable d'en faire un tutoriel à part, surtout vu la longueur de celui là :)
+J'essaierai d'en faire un et je mettrai le lien ici.
+
+## Premiers pas avec Yeoman
+![Yeoman](http://yeoman.io/assets/img/tool-yo.c3b1.png)
+
+Yeoman, c'est la simplicité à son sommet. 
+
+Pour installer Yeoman, c'est très simple, exécutez la commande suivante : 
+
+<pre>
+npm install -g yo
+</pre>
+
+**Attention :** 
+N'installez JAMAIS de module avec sudo (ou droits administrateur dans Windows), JAMAIS. Certains modules font beaucoup de choses, et il serait bête qu'un package développé par un hippie foute le bordel sur votre machine (même si vous avez Vagrant :) )
+
+Maintenant que Yeoman est installé, on l'appelle en exécutant la commande : 
+
+<pre>
+yo
+</pre>
+
+Le petit bonhomme vous dit bonjour et vous demande que faire :)
+
+Demandez lui d'installer un générateur, et parmi ceux proposés, choisissez dans la liste Angular-Fullstack. Il s'agit d'un générateur qui va créer et organiser toute une hiérarchie de dossiers, de fichiers, et de modules pour mettre en place la stack MEAN.
+
+Je vous conseille de lire le README du dépôt github du concepteur du générateur [ici](https://github.com/DaftMonk/generator-angular-fullstack)
+
+Ensuite, créez un nouveau dossier _exemple_ et exécutez la ligne de commande : 
+
+<pre>
+yo angular-fullstack exemple
+</pre>
+
+La configuration débute et différentes questions sont posées. On va en effet pouvoir configurer le client et le serveur : 
+<pre>
+Client
+
+Scripts: JavaScript, CoffeeScript // Langage de script au choix. 
+Markup: HTML, Jade // Choix d'un préprocesseur
+Stylesheets: CSS, Stylus, Sass, Less, // Choix d'un préprocesseur
+Angular Routers: ngRoute, ui-router // Choix d'un module pour les routes AngularJS
+
+
+Server
+
+Database: None, MongoDB // Choix d'un serveur de base de données
+Authentication boilerplate: Yes, No // Génération d'un système d'authentification pour la webapp
+oAuth integrations: Facebook Twitter Google // Intégration des API d'authentification FB, G+ et Twitter
+Socket.io integration: Yes, No // Intégration du module Socket.io
+</pre>
+
+Bon, encore une fois, c'est du lourd. 
+
+Yeoman nous demande quels langages on souhaite utiliser pour la partie client, et quels modules on veut intégrer à la partie serveur.
+
+### Le client
+Pour ce qui est du choix du langage de script, on peut choisir de rester sur du classique avec JavaScript, ou tenter l'aventure en utilisant CoffeeScript. CoffeeScript est considéré comme un langage à part entière, mais qui ressemble quand même beaucoup à un préprocesseur JavaScript. En d'autres termes, c'est un langage qui se compile en JavaScript, et qui simplifie à l'extrême la syntaxe du JavaScript. Pour un code similaire, le CoffeeScript permet d'économiser un tiers des lignes JavaScript. Plutôt not bad donc. Pour l'exemple, on choisit CoffeeScript
+
+Pour le markup language, on a au choix, HTML ou Jade. Franchement, je vous conseille de vous mettre à Jade. Le HTML c'est vraiment moche à côté. C'est une question d'habitude, et je peux vous dire que la courbe de difficulté pour apprendre Jade n'est pas bien élevée. Pour l'exemple, on choisit donc Jade.
+
+Pour ce qui est des Stylesheets, même chose, dégagez moi cette merde de CSS, et ouvrez les portes aux préprocesseurs. Vous pourrez faire tellement de nouvelles choses qui vont vous simplifier la vie. Vous aurez la possibilité d'utiliser des variables, des mixins (héritage multiple) ou encore des nested rules. Ca vaut le coup. Personnellement, ma préférence va pour Stylus, bien que Sass soit vraiment pas mal (Compass est excellent). En revanche, Less est maintenant assez loin derrière, et si vous découvrez les préprocesseurs, je vous conseille de passer outre celui-là et de faire votre choix parmi les deux premiers. Pour l'exemple, on choisit Stylus.
+Pour finir, le mot d'ordre : faites plus en écrivant moins.
+
+Pour les routes d'AngularJS, là franchement, je vais pas me mettre à faire un tuto là dessus maintenant. Déjà que j'essaie avec le plus grand mal d'éviter de m'éparpiller dans ce tuto... 
+Ca sera l'objet d'un autre wiki :) 
+Pour l'exemple, on choisit ui-Router.
+
+### Le serveur
+Yeoman nous propose de configurer un système de gestion NoSQL (MongoDB). Autant l'utiliser ici, il sera ainsi configuré dès le début pour le projet.
+
+Pour le système d'authentification, c'est plutôt sympa car ça permet de mettre en place quelques ressources pratiques pour réaliser un système de connexion signin/signup plutôt cool. On répond Yes.
+
+Ensuite, les authentifications oAuth sont liées aux API proposées par Google, Facebook et Twitter. Dans l'exemple on ne va pas l'utiliser mais ça pourra faire l'objet d'un tuto plus tard. Réponse No.
+
+Socket.io : On ne l'intègre pas, mais un tuto sera fait dessus.
+
