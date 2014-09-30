@@ -245,7 +245,7 @@ Maintenant que Yeoman a fait son petit boulot, voilà ce que vous avez:
     └── views               - Vues du serveur
 </pre>
 
-Comme vous le voyez, le squelette est plutôt complet. On parlera du e2e dans une autre partie du tuto (notions de test JavaScript avec Protractor, Karma et Jasmine).
+Comme vous le voyez, le squelette est plutôt complet. On parlera du e2e dans une autre partie du tuto (Méthodologie de test end-to-end avec Protractor, Karma et Jasmine).
 
 Maintenant que le projet est mis en place, deux petites commandes toutes simples et la webapp sera en vie !
 
