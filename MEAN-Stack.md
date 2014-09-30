@@ -198,7 +198,7 @@ Bon, encore une fois, c'est du lourd.
 Yeoman nous demande quels langages on souhaite utiliser pour la partie client, et quels modules on veut intégrer à la partie serveur.
 
 ### Le client
-Pour ce qui est du choix du langage de script, on peut choisir de rester sur du classique avec JavaScript, ou tenter l'aventure en utilisant CoffeeScript. CoffeeScript est considéré comme un langage à part entière, mais qui ressemble quand même beaucoup à un préprocesseur JavaScript. En d'autres termes, c'est un langage qui se compile en JavaScript, et qui simplifie à l'extrême la syntaxe du JavaScript. Pour un code similaire, le CoffeeScript permet d'économiser un tiers des lignes JavaScript. Plutôt not bad donc. Pour l'exemple, on choisit CoffeeScript
+Pour ce qui est du choix du langage de script, on peut choisir de rester sur du classique avec JavaScript, ou tenter l'aventure en utilisant CoffeeScript. CoffeeScript est considéré comme un langage à part entière, mais qui ressemble quand même beaucoup à un préprocesseur JavaScript. En d'autres termes, c'est un langage qui se compile en JavaScript, et qui simplifie à l'extrême la syntaxe du JavaScript. Pour un code similaire, le CoffeeScript permet d'économiser un tiers des lignes JavaScript. Plutôt not bad donc. Pour l'exemple, on choisit CoffeeScript. Faites un tour [ici](http://coffeescript.org)
 
 Pour le markup language, on a au choix, HTML ou Jade. Franchement, je vous conseille de vous mettre à Jade. Le HTML c'est vraiment moche à côté. C'est une question d'habitude, et je peux vous dire que la courbe de difficulté pour apprendre Jade n'est pas bien élevée. Pour l'exemple, on choisit donc Jade.
 
