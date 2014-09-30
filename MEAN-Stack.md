@@ -239,4 +239,31 @@ Maintenant que Yeoman a fait son petit boulot, voilà ce que vous avez:
     └── views               - Vues du serveur
 </pre>
 
-Comme vous le voyez, le squelette est plutôt complet. On parlera du e2e dans une autre partie du tuto (notions de test JavaScript avec Protractor, Karma et Jasmine)
+Comme vous le voyez, le squelette est plutôt complet. On parlera du e2e dans une autre partie du tuto (notions de test JavaScript avec Protractor, Karma et Jasmine).
+
+Maintenant que le projet est mis en place, deux petites commandes toutes simples et la webapp sera en vie !
+
+Avant de pouvoir exécuter la webapp, il faut lancer le serveur mongoDB. Une chose à savoir est que MongoDB a besoin d'un répertoire pour pouvoir écrire les données. Par défaut, ce répertoire n'existe pas et il est nécessaire de le créé en exécutant : 
+
+<pre>
+mkdir -p /data/db
+</pre>
+
+Exécutez maintenant : 
+<pre>
+sudo mongod
+</pre>
+
+Le serveur mongoDB est en écoute !
+
+Enfin, exécutez
+
+<pre>
+grunt serve
+</pre>
+
+Cette commande va exécuter le serveur NodeJS de la webapp et va ouvrir la navigateur à l'adresse locale où le serveur est en écoute. 
+
+TADAM ! Votre MEAN app est en vie :)
+
+Il est intéressant de noter que grunt utilise le module livereload afin de recompiler et de rafraîchir la webapp à chaque fois qu'une modification dans un fichier est faite ! Si vous modifiez client/index.jade, un fichier html est généré, réinjecté dans la webapp, et la navigateur rafraichie la page. Magique ! 
