@@ -159,6 +159,16 @@ Pour installer Yeoman, c'est très simple, exécutez la commande suivante :
 npm install -g yo
 </pre>
 
+On peut noter deux choses. On emploie ici la commande _npm_ (Node Package Manager), qui est un outil intégré à NodeJS et qui permet de gérer ses packages. Ici, on installe le package yo à l'aide de npm, avec l'option -g. Cette option permet d'installer le package de manière globale, et non pas uniquement des les modules du projet en cours.
+
+En fait, il faut savoir que les modules NodeJS d'une web app sont stockés dans le répertoire node_modules à la racine dans laquelle se trouve la webapp. 
+
+Il existe une règle simple pour savoir si on doit installer un module de manière globale ou en local:
+
+Si on souhaite installer un module que l'on veut utiliser dans la webapp, en utilisant require('module') par exemple, alors il faut l'installer localement, à la racine de la webapp (pas de -g).
+
+Si on veut utiliser un module en ligne de commande (comme yeoman), alors il faut l'installer globalement pour que les binaires soient liés aux variables d'environnement PATH (précisément ce que l'on veut faire ici).
+
 **Attention :** 
 N'installez JAMAIS de module avec sudo (ou droits administrateur dans Windows), JAMAIS. Certains modules font beaucoup de choses, et il serait bête qu'un package développé par un hippie foute le bordel sur votre machine (même si vous avez Vagrant :) )
 
