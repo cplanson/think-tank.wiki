@@ -23,7 +23,7 @@ MongoDB est un système de gestion de bases de données orientée documents qui 
 La manipulation de ce type de SGBD se fait en JavaScript, comme on va le voir par la suite.
 
 #### Express ####
-Express est un framework MVC côté serveur conçu spécialement pour NodeJS. Il permet de construire des sites complets de manière assez simple. Il s'agit du framework le plus utilisé à l'heure actuelle sous NodeJS. Pour faire une analogie, Express est au Zend ce que NodeJS est au PHP. D'un coté, on a NodeJS/Express, et de l'autre PHP/Zend.
+Express est un framework MVC côté serveur conçu spécialement pour NodeJS. Il permet de construire des sites complets de manière assez simple. Il s'agit du framework le plus utilisé à l'heure actuelle sous NodeJS. Pour faire une analogie, Express est à NodeJS ce que Zend est à PHP. D'un coté, on a NodeJS/Express, et de l'autre PHP/Zend.
 
 #### AngularJS ####
 On ne présente plus AngularJS... C'est LE framework MVC côté client le plus utilisé à l'heure actuelle. Il est développé par Google et permet d'étendre les capacités de JavaScript pour générer des vues dynamiques.  D'un point de vue technique, il adapte et étend le HTML pour servir du contenu dynamique grâce à un data-binding bidirectionnel en autorisant une synchronisation automatique des modèles et des vues. 
