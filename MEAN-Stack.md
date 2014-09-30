@@ -172,7 +172,7 @@ Le petit bonhomme vous dit bonjour et vous demande que faire :)
 
 Demandez lui d'installer un générateur, et parmi ceux proposés, choisissez dans la liste Angular-Fullstack. Il s'agit d'un générateur qui va créer et organiser toute une hiérarchie de dossiers, de fichiers, et de modules pour mettre en place la stack MEAN.
 
-Je vous conseille de lire le README du dépôt github du concepteur du générateur [ici](https://github.com/DaftMonk/generator-angular-fullstack)
+Je vous conseille de lire le README du dépôt github du concepteur du générateur [ici].(https://github.com/DaftMonk/generator-angular-fullstack)
 
 Ensuite, créez un nouveau dossier _exemple_ et exécutez la ligne de commande : 
 
@@ -207,7 +207,7 @@ Pour ce qui est du choix du langage de script, on peut choisir de rester sur du 
 
 Pour le markup language, on a au choix, HTML ou Jade. Franchement, je vous conseille de vous mettre à Jade. Le HTML c'est vraiment moche à côté. C'est une question d'habitude, et je peux vous dire que la courbe de difficulté pour apprendre Jade n'est pas bien élevée. Pour l'exemple, on choisit donc Jade. C'est par [ici](http://jade-lang.com) que ça se passe ;)
 
-Pour ce qui est des Stylesheets, même chose, dégagez moi cette merde de CSS, et ouvrez les portes aux préprocesseurs. Vous pourrez faire tellement de nouvelles choses qui vont vous simplifier la vie. Vous aurez la possibilité d'utiliser des variables, des mixins (héritage multiple) ou encore des nested rules. Ca vaut le coup. Personnellement, ma préférence va pour Stylus, bien que Sass soit vraiment pas mal (Compass est excellent). En revanche, Less est maintenant assez loin derrière, et si vous découvrez les préprocesseurs, je vous conseille de passer outre celui-là et de faire votre choix parmi les deux premiers. Pour l'exemple, on choisit Stylus.
+Pour ce qui est des Stylesheets, même chose, dégagez moi cette merde de CSS, et ouvrez les portes aux préprocesseurs. Vous pourrez faire tellement de nouvelles choses qui vont vous simplifier la vie. Vous aurez la possibilité d'utiliser des variables, des mixins (héritage multiple) ou encore des nested rules. Ca vaut le coup. Personnellement, ma préférence va pour Stylus, bien que Sass soit vraiment pas mal (Compass est excellent). En revanche, Less est maintenant assez loin derrière, et si vous découvrez les préprocesseurs, je vous conseille de passer outre celui-là et de faire votre choix parmi les deux premiers. Pour l'exemple, on choisit Stylus (le [site](http://learnboost.github.io/stylus/) du projet)
 Pour finir, le mot d'ordre : faites plus en écrivant moins.
 
 Pour les routes d'AngularJS, là franchement, je vais pas me mettre à faire un tuto là dessus maintenant. Déjà que j'essaie avec le plus grand mal d'éviter de m'éparpiller dans ce tuto... 
