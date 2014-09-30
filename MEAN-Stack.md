@@ -5,7 +5,7 @@
 
 Une stack est une pile de technologies utilisée pour développer une application web. Cette couche est définie par l'utilisation conjointe d'un système d'exploitation, d'un langage de programmation, d'un système de base de données et d'un serveur web. Jusqu'à maintenant, on était habitué à utiliser la stack la plus répandue : **LAMP** (_Linux_, _Apache_, _MySQL_, _PHP_). On ne la présente plus, c'est elle qui représente la quasi totalité des plateformes web sur le net.
 
-Il est intéressant de noter que l'on peut créer n'importe quelle stack, puisque le principe même de ce concept est basé sur sa modularité. On pourrait très bien imaginer une stack MTMP (_Mac_, _Tornardo_, _MongoDB_, _Python_) par exemple. Cependant, l'intérêt d'utiliser une stack pour un projet est lié aux fonctionnalités qu'elle offre, et dépend ainsi de ses différents modules et frameworks. On s'orientera plus vers une stack LAMP qu'une hypothétique stack MTMP dans le cas d'une plateforme de e-commerce (le framework Magento est utilisable via PHP par exemple, mais non disponible sur Python).
+Il est intéressant de noter que l'on peut créer n'importe quelle stack, puisque le principe même de ce concept est basé sur sa modularité. On pourrait très bien imaginer une stack MTMP (_Mac_, _Tornado_, _MongoDB_, _Python_) par exemple. Cependant, l'intérêt d'utiliser une stack pour un projet est lié aux fonctionnalités qu'elle offre, et dépend ainsi de ses différents modules et frameworks. On s'orientera plus vers une stack LAMP qu'une hypothétique stack MTMP dans le cas d'une plateforme de e-commerce (le framework Magento est utilisable via PHP par exemple, mais non disponible sur Python).
 
 ## La stack MEAN
 
