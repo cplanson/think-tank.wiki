@@ -239,4 +239,4 @@ Maintenant que Yeoman a fait son petit boulot, voilà ce que vous avez:
     └── views               - Vues du serveur
 </pre>
 
-Comme vous le voyez, le squelette est plutôt complet. On parlera du e2e dans une autre partie du tuto (notions de test JavaScript avec Protractor, Karma et Jasmin)
+Comme vous le voyez, le squelette est plutôt complet. On parlera du e2e dans une autre partie du tuto (notions de test JavaScript avec Protractor, Karma et Jasmine)
