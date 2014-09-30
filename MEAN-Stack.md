@@ -218,3 +218,25 @@ Ensuite, les authentifications oAuth sont liées aux API proposées par Google, 
 
 Socket.io : On ne l'intègre pas, mais un tuto sera fait dessus.
 
+### L'architecture
+Maintenant que Yeoman a fait son petit boulot, voilà ce que vous avez:
+
+<pre>
+├── client
+│   ├── app                 - Composants de l'application côté client
+│   ├── assets              - Images, polices, ...
+│   ├── components          - Composants tels que des navbar, ou tout autre composants réutilisables
+│
+├── e2e                     - Tests E2E avec Protractor
+│
+└── server
+    ├── api                 - API du serveur
+    ├── auth                - Composants pour l'authentification
+    ├── components          - Composants réutilisables
+    ├── config              - Configuration de l'app
+    │   └── local.env.js    - Variables d'environnement
+    │   └── environment     - Configuration de l'environnement de Node (production, développement, test)
+    └── views               - Vues du serveur
+</pre>
+
+Comme vous le voyez, le squelette est plutôt complet. On parlera du e2e dans une autre partie du tuto (notions de test JavaScript avec Protractor, Karma et Jasmin)
