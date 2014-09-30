@@ -28,17 +28,20 @@ Et voilà, votre dossier "vagrant_test" contient maintenant un fichier de config
 Comme dit précedemment Vagrant se base sur une app telle que VirtualBox pour faire tourner les VM. Sous Vagrant, une VM "de base" est appelée "Box". Une Box est l'image à partir de laquelle une instance de VM va être déployée et démarrée. Cette instance, on peut l'arrêter, la redémarrer, la modifier et la détruire, cependant la Box utilisée à la base pour créer cette VM restera inchangée. En d'autres termes, une Box est une "template". 
 
 On ne lance pas une VM "brute" (j'entends par là créée avec VirtualBox) directement sous Vagrant. Il est possible de monter soi-même sa VM de toutes pièces en utilisant VirtualBox et ensuite configurer Vagrant pour l'utiliser comme une Box, mais cela implique certaines contraintes (notamment, la VM doit obligatoirement avoir les additions invités de VB pour fonctionner correctement avec Vagrant). 
+
 Le but de Vagrant (et de ce tuto) est de simplifier le déploiement d'une machine au maximum, et pour cela, les dévs derrière le projet Vagrant ont mis en ligne un site d'hébergement de Box, [Vagrant Cloud](http://vagrantcloud.com). Il est possible d'y récupérer des Box mis en ligne par d'autres utilisateurs, et également d'y uploader sa propre Box customisée pour la mettre ainsi à disposition des autres (et notamment des membres de son équipe). À partir de la version 1.6, Vagrant permet de télécharger les box depuis 
 Vagrant Cloud directement à partir de la ligne de commande. 
 
 ## Configuration de Vagrant
 
 Sur Vagrant Cloud, chaque box est identifiée par le nom de l'utilisateur qui l'a mis en ligne ainsi qu'un nom propre à la box. Par exemple, cplanson/MaBox permet d'indiquer à Vagrant que l'on souhaite télécharger la box MaBox mis en ligne par cplanson sur Vagrant Cloud.
+
 Nous allons modifier le fichier de configuration Vagrantfile pour indiquer à Vagrant que l'on souhaite utiliser la box "avenuefactory/lamp" qui contient une installation Ubuntu avec un environnement LAMP. Pour cela il suffit de modifier la ligne `config.vm.box="base"` et de remplacer _base_ par _avenuefactory/lamp_
 
 # Mettre en place le réseau
 
 Le but étant d'installer un environnement LAMP, ce serait bien de pouvoir accéder à notre serveur apache depuis la machine hôte. Pour ce faire, revenons à notre fichier de configuration et décommentons la ligne `config.vm.network "forwarded_port", guest:80, host:8080`
+
 On a ainsi indiqué à Vagrant de forwarder le port 8080 sur notre machine hôte vers le port 80 de notre machine invitée. Il est également possible de configurer Vagrant pour utiliser un réseau privé, ou même un réseau public.
 
 # Téléchargement et déploiement de la box
@@ -57,7 +60,7 @@ Vous pouvez vérifier la bonne configuration du réseau en vous rendant sur `htt
 
 ## Partage des dossiers
 
-Par défaut, le dossier `vagrant_test` est partagé sur votre VM et accessible dans le répertoire /vagrant, faites le test : ssh sur la VM, puis `cd  /vagrant` et `ls`, vous devriez voir s'afficher votre _Vagrantfile_
+Par défaut, le dossier `vagrant_test` est partagé sur votre VM et accessible dans le répertoire /vagrant, faites le test : ssh sur la VM, puis `cd  /vagrant` et `ls`, vous devriez voir s'afficher votre _Vagrantfile_. 
 Il est également possible de configurer le partage d'autres dossiers, les instructions sont contenues en commentaire dans le Vagrantfile et sur la doc en ligne.
 
 ## Arrêter/Supprimer la VM
