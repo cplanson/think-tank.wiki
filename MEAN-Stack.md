@@ -172,7 +172,7 @@ Le petit bonhomme vous dit bonjour et vous demande que faire :)
 
 Demandez lui d'installer un générateur, et parmi ceux proposés, choisissez dans la liste Angular-Fullstack. Il s'agit d'un générateur qui va créer et organiser toute une hiérarchie de dossiers, de fichiers, et de modules pour mettre en place la stack MEAN.
 
-Je vous conseille de lire le README du dépôt github du concepteur du générateur [ici].(https://github.com/DaftMonk/generator-angular-fullstack)
+Je vous conseille de lire le README du dépôt github du concepteur du générateur [ici](https://github.com/DaftMonk/generator-angular-fullstack).
 
 Ensuite, créez un nouveau dossier _exemple_ et exécutez la ligne de commande : 
 
