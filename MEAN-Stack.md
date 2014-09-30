@@ -116,19 +116,19 @@ Vous devriez être en v0.10.31
 On peut dors et déjà s'amuser en créant un petit serveur :)
 
 Créez un fichier _server.js_ avec comme contenu : 
+<pre>
+var http = require('http');
 
-`var http = require('http');`
+http.createServer(function (req, res) {
 
-`http.createServer(function (req, res) {`
+  res.writeHead(200, {'Content-Type': 'text/plain'});
 
-  `res.writeHead(200, {'Content-Type': 'text/plain'});`
+  res.end('Meuuuuuh\n');
 
-  `res.end('Meuuuuuh\n');`
+}).listen(1337, '127.0.0.1');
 
-`}).listen(1337, '127.0.0.1');`
-
-`console.log('Server running...');`
-
+console.log('Server running...');
+</pre>
 La première ligne permet de charger dans une variable le module http. Il faut savoir que Node est livré avec quelques modules de base, notamment le module http, qui offre des outils pour créer un serveur web. On pourra ensuite récupérer d'autres modules grâce au gestionnaire de paquet de Node : NPM.
 
 Ensuite, on appelle la fonction createServer en lui donnant en paramètre la fonction à exécuter lorsqu'un client s'est connecté au serveur. Cette fonction anonyme fait deux choses très simples:
@@ -138,6 +138,5 @@ On formate la réponse du serveur (HTTP code 200 : réponse OK, Type de contenu 
 Pour exécuter le serveur, c'est très simple : node server.js
 
 Et voilàààà ! Vous avez créé votre serveur, accessible sur localhost:1337
-
 
 
