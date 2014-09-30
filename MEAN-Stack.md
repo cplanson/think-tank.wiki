@@ -111,7 +111,10 @@ Tout d'abord, installons Node ! Allons sur la page du site : http://nodejs.org
 
 Au passage, c'est évidemment compatible OSX/Linux/Windows, et peu importe l'architecture utilisée (x86, x64).
 
-Une fois que c'est installé, lancez une invite de commande, et tapez node -v
+Une fois que c'est installé, lancez une invite de commande, et tapez : 
+<pre>
+node -v
+</pre>
 Vous devriez être en v0.10.31
 
 On peut dors et déjà s'amuser en créant un petit serveur :)
@@ -136,8 +139,10 @@ Ensuite, on appelle la fonction createServer en lui donnant en paramètre la fon
 
 On formate la réponse du serveur (HTTP code 200 : réponse OK, Type de contenu : Text), puis on termine la réponse en renvoyant la chaine de caractères. Pour finir, on place le serveur en écoute sur le port 1337 en localhost.
 
-Pour exécuter le serveur, c'est très simple : node server.js
-
+Pour exécuter le serveur, c'est très simple : 
+<pre>
+node server.js
+</pre>
 Et voilàààà ! Vous avez créé votre serveur, accessible sur localhost:1337
 
 Dans l'idéal, je voudrais passer du temps à vous expliquer un certain nombre de choses sur NodeJS, mais je pense qu'il est préférable d'en faire un tutoriel à part, surtout vu la longueur de celui là :)
