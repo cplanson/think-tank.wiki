@@ -1,4 +1,4 @@
-# La MEAN Stack
+# Créer une webapp grâce à MEAN
 
 ## Préambule
 ### Qu'est ce qu'une Stack ?
@@ -7,7 +7,7 @@ Une stack est une pile de technologies utilisée pour développer une applicatio
 
 Il est intéressant de noter que l'on peut créer n'importe quelle stack, puisque le principe même de ce concept est basé sur sa modularité. On pourrait très bien imaginer une stack MTMP (_Mac_, _Tornado_, _MongoDB_, _Python_) par exemple. Cependant, l'intérêt d'utiliser une stack pour un projet est lié aux fonctionnalités qu'elle offre, et dépend ainsi de ses différents modules et frameworks. On s'orientera plus vers une stack LAMP qu'une hypothétique stack MTMP dans le cas d'une plateforme de e-commerce (le framework Magento est utilisable via PHP par exemple, mais non disponible sur Python).
 
-## La stack MEAN
+## Technologies utilisées
 
 MEAN est une stack articulée autour des technologies MongoDB/Express/AngularJS/NodeJS.
 
