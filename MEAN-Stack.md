@@ -286,7 +286,7 @@ grunt serve
 Cette commande va faire de très nombreuses choses, parmi lesquelles : 
 * Compiler les sources Coffee, Stylus et Jade
 * Combiner les sources JS en un fichier, combiner les sources CSS en un fichier
-* Minifier le fichier JS et le fichier CSS, à la fois pour la partie vendor (NB: vendor contient tout les bibliothèques tierces telles que Bootstrap et AngularJS par exemple) que la partie app (le code de la webapp)
+* Minifier le fichier JS et le fichier CSS, à la fois pour la partie vendor (NB: vendor contient toutes les bibliothèques tierces telles que Bootstrap et AngularJS par exemple) et pour la partie app (le code de la webapp)
 * Démarrer le serveur Express
  
 Après ça, Grunt va ouvrir la navigateur à l'adresse locale où le serveur est en écoute. 
