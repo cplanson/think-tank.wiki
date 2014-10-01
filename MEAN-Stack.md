@@ -138,7 +138,7 @@ http.createServer(function (req, res) {
 
   res.writeHead(200, {'Content-Type': 'text/plain'});
 
-  res.end('Meuuuuuh\n');
+  res.end('Miaou\n');
 
 }).listen(1337, '127.0.0.1');
 
@@ -154,7 +154,7 @@ Pour exécuter le serveur, c'est très simple :
 <pre>
 node server.js
 </pre>
-Et voilàààà ! Vous avez créé votre serveur, accessible sur localhost:1337
+Et voilàààà ! Vous avez créé votre serveur: il miaule et il est accessible sur localhost:1337 :)
 
 Dans l'idéal, je voudrais passer du temps à vous expliquer un certain nombre de choses sur NodeJS, mais je pense qu'il est préférable d'en faire un tutoriel à part, surtout vu la longueur de celui là :)
 J'essaierai d'en faire un et je mettrai le lien ici.
