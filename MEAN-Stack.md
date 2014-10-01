@@ -318,10 +318,10 @@ Il est intéressant de noter que grunt utilise le module livereload afin de reco
 # Tutos relatifs
 * JavaScript avancé
 * NodeJS
+* Express
 * MongoDB
 * Mongoose
 * AngularJS
-* Express
 * Jade
 * Stylus
 * CoffeeScript
