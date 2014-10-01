@@ -54,9 +54,9 @@ Il s'agit d'un module NodeJS, qui s'exécute en ligne de commande, et qui permet
 
 #### Bower ####
 *Qu'est ce que Bower ?*
+
 Bower est un module NodeJS qui se charge d'importer et de mettre à jour les frameworks et autres outils web que l'on utilise dans un projet web. Il peut par exemple installer AngularJS et le maintenir à jour, il peut installer jQuery au sein du projet, ... La ligne de commande : 
-<pre> 
-bower install jquery
+<pre> bower install jquery
 </pre>
 va par exemple automatiquement télécharger et installer la bibliothèque jquery pour le projet dans lequel la commande a été exécutée.
 
@@ -66,6 +66,7 @@ va par exemple automatiquement télécharger et installer la bibliothèque jquer
 
 #### Grunt ####
 *Qu'est ce que Grunt ?*
+
 Grunt est un module NodeJS qui automatise n'importe quelle action (déploiement sur un serveur d'un projet web tout entier, compilation de sources, preprocessing, ...).
 
 [Site](http://gruntjs.com/)
