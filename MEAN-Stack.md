@@ -283,7 +283,13 @@ Enfin, exécutez
 grunt serve
 </pre>
 
-Cette commande va exécuter le serveur NodeJS de la webapp et va ouvrir la navigateur à l'adresse locale où le serveur est en écoute. 
+Cette commande va faire de très nombreuses choses, parmi lesquelles : 
+* Compiler les sources Coffee, Stylus et Jade
+* Combiner les sources JS en un fichier, combiner les sources CSS en un fichier
+* Minifier le fichier JS et le fichier CSS, à la fois pour la partie vendor (NB: vendor contient tout les bibliothèques tierces telles que Bootstrap et AngularJS par exemple) que la partie app (le code de la webapp)
+* Démarrer le serveur Express
+ 
+Après ça, Grunt va ouvrir la navigateur à l'adresse locale où le serveur est en écoute. 
 
 TADAM ! Votre MEAN app est en vie :)
 
