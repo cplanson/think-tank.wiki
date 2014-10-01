@@ -325,3 +325,4 @@ Il est intéressant de noter que grunt utilise le module livereload afin de reco
 * Jade
 * Stylus
 * CoffeeScript
+* Cloud (SaaS, PaaS, ...)
