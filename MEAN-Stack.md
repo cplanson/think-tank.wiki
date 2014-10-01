@@ -308,3 +308,14 @@ Après ça, Grunt va ouvrir le navigateur à l'adresse locale où le serveur est
 TADAM ! Votre MEAN app est en vie :)
 
 Il est intéressant de noter que grunt utilise le module livereload afin de recompiler et de rafraîchir la webapp à chaque fois qu'une modification dans un fichier est faite ! Si vous modifiez client/index.jade, un fichier html est généré, réinjecté dans la webapp, et la navigateur rafraichit la page. Magique ! 
+
+Prochaines étapes:
+* Déploiement sur OpenShift
+* Mise en place des tests end-to-end avec Karma, Protractor, Jasmine
+
+Tutos relatifs:
+* JavaScript avancé
+* NodeJS
+* MongoDB
+* AngularJS
+* Express
