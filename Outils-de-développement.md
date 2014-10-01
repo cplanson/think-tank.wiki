@@ -8,8 +8,8 @@ Un éditeur de code source universel pour tous les langages de programmation et 
 * [Package control](http://wbond.net/sublime_packages/package_control) :
 De loin le premier plugin à installer. Il vous permettra de gérer facilement vos plugins sans devoir les installer manuellement.
  
-* [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
-Indispensable pour commenter leur code. Ce plugin vous permettra de générer rapidement des commentaires.
+* [DocBlockr](https://github.com/spadgos/sublime-jsdocs) :
+Indispensable pour commenter le code. Ce plugin vous permettra de générer rapidement des commentaires.
 
 * [Alignment](http://wbond.net/sublime_packages/alignment)
 Via une combinaison de touches, il alignera votre code afin de le rendre plus lisible.
