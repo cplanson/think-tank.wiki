@@ -312,6 +312,7 @@ Il est intéressant de noter que grunt utilise le module livereload afin de reco
 # Prochaines étapes:
 * Déploiement sur OpenShift
 * Mise en place des tests end-to-end avec Karma, Protractor, Jasmine
+* Intégration continue avec TravisCI
 
 # Tutos relatifs:
 * JavaScript avancé
