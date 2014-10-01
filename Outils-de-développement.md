@@ -1,7 +1,7 @@
 **Développement**
 
 ### [Sublime Text](http://www.sublimetext.com/)
-Un éditeur de code source universel pour tous les langages de programmation et des scripts que vous pouvez imaginer. Sa grand force réside dans sa simplicité, sa légèreté et son système de plug-ins.
+Un éditeur de code source universel pour tous les langages de programmation et les langages de scripts que vous pouvez imaginer. Sa grand force réside dans sa simplicité, sa légèreté et son système de plug-ins.
 
 **Plug-ins**
 
