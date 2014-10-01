@@ -24,7 +24,7 @@ La boite à outils parfaite pour le dev web
 Une combinaison de touches et voila votre javascript minifié. Il utilise Google Closer Compiler ou UglifiJS
 
 * [Tag](https://github.com/SublimeText/Tag) :
-Voici un plugin fort sympathique. Il apporte tout un tas de fonctionnalités dans l’écriture des balises Html. Il indentera vos lignes, fermera vos balises et vous avertira même des balises non fermées. 
+Il apporte tout un tas de fonctionnalités dans l’écriture des balises Html. Il indentera vos lignes, fermera vos balises et vous avertira même des balises non fermées. 
 
 * [ColorPicker](http://weslly.github.io/ColorPicker/) :
 Ce plugin affichera une petite fenêtre contenant tout le nécessaire pour trouver ou retrouver une couleur.
