@@ -319,5 +319,9 @@ Il est intéressant de noter que grunt utilise le module livereload afin de reco
 * JavaScript avancé
 * NodeJS
 * MongoDB
+* Mongoose
 * AngularJS
 * Express
+* Jade
+* Stylus
+* CoffeeScript
