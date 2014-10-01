@@ -54,7 +54,11 @@ Il s'agit d'un module NodeJS, qui s'exécute en ligne de commande, et qui permet
 
 #### Bower ####
 *Qu'est ce que Bower ?*
-Bower est un module NodeJS qui se charge d'importer et de mettre à jour les frameworks et autres outils web que l'on utilise dans un projet web. Il peut par exemple installer AngularJS et le maintenir à jour, il peut installer jQuery au sein du projet, ... La ligne de commande : _bower install jquery_ va par exemple automatiquement télécharger et installer la bibliothèque jquery pour le projet dans lequel la commande a été exécutée.
+Bower est un module NodeJS qui se charge d'importer et de mettre à jour les frameworks et autres outils web que l'on utilise dans un projet web. Il peut par exemple installer AngularJS et le maintenir à jour, il peut installer jQuery au sein du projet, ... La ligne de commande : 
+<pre> 
+bower install jquery
+</pre>
+va par exemple automatiquement télécharger et installer la bibliothèque jquery pour le projet dans lequel la commande a été exécutée.
 
 [Site](http://bower.io/)
 
@@ -75,7 +79,14 @@ Il est également important de savoir que Yeoman inclut à la fois Grunt et Bowe
 
 J'ai parlé des générateurs Yeoman tout à l'heure. L'avantage de ces derniers, c'est qu'on peut les programmer pour qu'ils fassent tout ce qu'on veut, y compris automatiser complètement l'installation d'un projet MEAN. C'est le cas de ce générateur par exemple : [generator-angular-fullstack](https://www.npmjs.org/package/generator-angular-fullstack)
 
-Comme on peut le voir, il s'agit d'un package NodeJS (= module) et est donc sur le site du gestionnaire de module de NodeJS : NPM. Le module peut ainsi s'installer en utiliant NPM (la commande _npm install generator-angular-fullstack_ permet de le faire), ou encore mieux: Yeoman propose d'installer le paquet directement dans ses propres sources. L'intérêt est de regrouper tous les générateurs dans Yeoman.
+Comme on peut le voir, il s'agit d'un package NodeJS (= module) et est donc sur le site du gestionnaire de module de NodeJS : NPM. Le module peut ainsi s'installer en utilisant NPM.
+La commande 
+<pre>
+npm install generator-angular-fullstack
+</pre>
+permet de le faire. 
+
+Ou encore mieux: Yeoman propose d'installer le paquet directement dans ses propres sources. L'intérêt est de regrouper tous les générateurs dans Yeoman.
 
 # Plate-forme d'hébergement de la webapp
 
