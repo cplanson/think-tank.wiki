@@ -11,26 +11,26 @@ De loin le premier plugin à installer. Il vous permettra de gérer facilement v
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs) :
 Indispensable pour commenter le code. Ce plugin vous permettra de générer rapidement des commentaires.
 
-* [Alignment](http://wbond.net/sublime_packages/alignment)
+* [Alignment](http://wbond.net/sublime_packages/alignment) :
 Via une combinaison de touches, il alignera votre code afin de le rendre plus lisible.
 
-* [Prefixr Plugin](http://wbond.net/sublime_packages/prefixr)
+* [Prefixr Plugin](http://wbond.net/sublime_packages/prefixr) :
 Très pratique pour les CSS, ce plugin ajoutera automatiquement les préfixes correspondants à votre syntaxe.
 
-* [Emmet](http://emmet.io/)
+* [Emmet](http://emmet.io/) :
 La boite à outils parfaite pour le dev web
 
-* [JSMinifier](https://github.com/cgutierrez/JsMinifier)
+* [JSMinifier](https://github.com/cgutierrez/JsMinifier) :
 Une combinaison de touches et voila votre javascript minifié. Il utilise Google Closer Compiler ou UglifiJS
 
-* [Tag](https://github.com/SublimeText/Tag)
+* [Tag](https://github.com/SublimeText/Tag) :
 Voici un plugin fort sympathique. Il apporte tout un tas de fonctionnalités dans l’écriture des balises Html. Il indentera vos lignes, fermera vos balises et vous avertira même des balises non fermées. 
 
-* [ColorPicker](http://weslly.github.io/ColorPicker/)
+* [ColorPicker](http://weslly.github.io/ColorPicker/) :
 Ce plugin affichera une petite fenêtre contenant tout le nécessaire pour trouver ou retrouver une couleur.
 
 
-### [Brackets](http://brackets.io/)
+### [Brackets](http://brackets.io/) :
 Un éditeur de code source créé par Adobe et très porté sur le développement web front-end. Un must have dans le genre. 
 
 ***
