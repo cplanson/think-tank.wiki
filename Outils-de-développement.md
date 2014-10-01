@@ -3,7 +3,7 @@
 * [Sublime Text](http://www.sublimetext.com/) :
 Un éditeur de code source universel pour tous les langages de programmation et des scripts que vous pouvez imaginer. Sa grand force réside dans sa simplicité, sa légèreté et son système de plug-ins.
 
-## Plug-ins
+**Plug-ins**
 
 * [Package control](http://wbond.net/sublime_packages/package_control) :
 De loin le premier plugin à installer. Il vous permettra de gérer facilement vos plugins sans devoir les installer manuellement.
