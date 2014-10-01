@@ -29,6 +29,10 @@ Voici un plugin fort sympathique. Il apporte tout un tas de fonctionnalités dan
 * [ColorPicker](http://weslly.github.io/ColorPicker/)
 Ce plugin affichera une petite fenêtre contenant tout le nécessaire pour trouver ou retrouver une couleur.
 
+
+### [Brackets](http://brackets.io/)
+Un éditeur de code source créé par Adobe et très porté sur le développement web front-end. Un must have dans le genre. 
+
 ***
 
 **Compilateurs / Transpileurs**
