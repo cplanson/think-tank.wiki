@@ -148,6 +148,8 @@ Et voilàààà ! Vous avez créé votre serveur, accessible sur localhost:1337
 Dans l'idéal, je voudrais passer du temps à vous expliquer un certain nombre de choses sur NodeJS, mais je pense qu'il est préférable d'en faire un tutoriel à part, surtout vu la longueur de celui là :)
 J'essaierai d'en faire un et je mettrai le lien ici.
 
+Bon, maintenant qu'on a vu comment créer un serveur NodeJS, on va passer à la prochaine étape : mettre en place la stack autour d'un serveur NodeJS.
+
 ## Premiers pas avec Yeoman
 ![Yeoman](http://yeoman.io/assets/img/tool-yo.c3b1.png)
 
@@ -262,7 +264,7 @@ Maintenant que le projet est mis en place, deux petites commandes toutes simples
 Avant de pouvoir exécuter la webapp, il faut installer et lancer le serveur mongoDB. 
 Pour l'installation de MongoDB, ça se passe [ici](http://www.mongodb.org/downloads).
 
-Une chose à savoir est que MongoDB a besoin d'un répertoire pour pouvoir écrire les données. Par défaut, ce répertoire n'existe pas et il est nécessaire de le créé en exécutant : 
+Une chose à savoir est que MongoDB a besoin d'un répertoire pour pouvoir écrire les données. Par défaut, ce répertoire n'existe pas et il est nécessaire de le créer en exécutant : 
 
 <pre>
 mkdir -p /data/db
