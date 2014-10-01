@@ -289,7 +289,7 @@ Cette commande va faire de très nombreuses choses, parmi lesquelles :
 * Minifier le fichier JS et le fichier CSS, à la fois pour la partie vendor (NB: vendor contient toutes les bibliothèques tierces telles que Bootstrap et AngularJS par exemple) et pour la partie app (le code de la webapp)
 * Démarrer le serveur Express
  
-Après ça, Grunt va ouvrir la navigateur à l'adresse locale où le serveur est en écoute. 
+Après ça, Grunt va ouvrir le navigateur à l'adresse locale où le serveur est en écoute. 
 
 TADAM ! Votre MEAN app est en vie :)
 
