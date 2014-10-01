@@ -211,11 +211,12 @@ Scripts: JavaScript, CoffeeScript // Langage de script au choix.
 Markup: HTML, Jade // Choix d'un préprocesseur
 Stylesheets: CSS, Stylus, Sass, Less, // Choix d'un préprocesseur
 Angular Routers: ngRoute, ui-router // Choix d'un module pour les routes AngularJS
-
+Include Bootstrap
+Include UI-Bootstrap
 
 Server
 
-Database: None, MongoDB // Choix d'un serveur de base de données
+Database: Use mongoDB with Mongoose // Choix d'un ORM
 Authentication boilerplate: Yes, No // Génération d'un système d'authentification pour la webapp
 oAuth integrations: Facebook Twitter Google // Intégration des API d'authentification FB, G+ et Twitter
 Socket.io integration: Yes, No // Intégration du module Socket.io
@@ -238,8 +239,10 @@ Pour les routes d'AngularJS, là franchement, je vais pas me mettre à faire un 
 Ca sera l'objet d'un autre wiki :) 
 Pour l'exemple, on choisit ui-Router.
 
+Ensuite, Yo nous demande si on souhaite intégrer Bootstrap et son module UI (user interface). Acceptez (j'espère que vous connaissez Bootstrap :) ).
+
 ### Le serveur
-Yeoman nous propose de configurer un système de gestion NoSQL (MongoDB). Autant l'utiliser ici, il sera ainsi configuré dès le début pour le projet.
+Yeoman nous propose de configurer un ORM, ici Mongoose. Pour simplifier, c'est une surcouche légère qui vient se greffer sur MongoDB pour simplifier le data modeling. Un sujet qui peut aider à comprendre [ici](http://stackoverflow.com/questions/9232562/mongoose-vs-mongodb-nodejs-modules-extensions-which-better-and-why).
 
 Pour le système d'authentification, c'est plutôt sympa car ça permet de mettre en place quelques ressources pratiques pour réaliser un système de connexion signin/signup plutôt cool. On répond Yes.
 
