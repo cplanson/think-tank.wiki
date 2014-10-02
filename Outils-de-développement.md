@@ -1,7 +1,7 @@
-**Développement**
+**IDE**
 
 ### [Sublime Text](http://www.sublimetext.com/)
-Un éditeur de code source universel pour tous les langages de programmation et les langages de scripts que vous pouvez imaginer. Sa grand force réside dans sa simplicité, sa légèreté et son système de plug-ins.
+Un éditeur de code source universel pour tous les langages de programmation et les langages de scripts que vous pouvez imaginer. Sa grand force réside dans sa simplicité, sa légèreté et son système de plug-ins. Tous les plugins sont répertoriés [sur ce site](https://sublime.wbond.net/).
 
 **Plug-ins**
 
@@ -29,6 +29,9 @@ Il apporte tout un tas de fonctionnalités dans l’écriture des balises Html. 
 * [ColorPicker](http://weslly.github.io/ColorPicker/) :
 Ce plugin affichera une petite fenêtre contenant tout le nécessaire pour trouver ou retrouver une couleur.
 
+* [SublimeLinter](https://sublime.wbond.net/packages/SublimeLinter) : Autorise l'installation de n'importe quel linter (un tracker d'erreurs en temps réel) pour la plupart des langages. Le plugin autorise la fonctionnalité, il est nécessaire d'installer ensuite le linter désiré.
+
+* [SublimeCodeIntel](https://sublime.wbond.net/packages/SublimeCodeIntel) : Transforme Sublime en véritable IDE. Autorise le refactoring, une auto-complétion performance etc.
 
 ### [Brackets](http://brackets.io/) 
 Un éditeur de code source créé par Adobe et très porté sur le développement web front-end. Un must have dans le genre. 
