@@ -1,5 +1,11 @@
 **IDE**
 
+### [Atom](https://atom.io/)
+Un éditeur de code made-in Github pour le développement web. 
+
+### [Brackets](http://brackets.io/) 
+Un éditeur de code source créé par Adobe et très porté sur le développement web front-end. Un must have dans le genre. 
+
 ### [Sublime Text](http://www.sublimetext.com/)
 Un éditeur de code source universel pour tous les langages de programmation et les langages de scripts que vous pouvez imaginer. Sa grand force réside dans sa simplicité, sa légèreté et son système de plug-ins. Tous les plugins sont répertoriés [sur ce site](https://sublime.wbond.net/).
 
@@ -32,9 +38,6 @@ Ce plugin affichera une petite fenêtre contenant tout le nécessaire pour trouv
 * [SublimeLinter](https://sublime.wbond.net/packages/SublimeLinter) : Autorise l'installation de n'importe quel linter (un tracker d'erreurs en temps réel) pour la plupart des langages. Le plugin autorise la fonctionnalité, il est nécessaire d'installer ensuite le linter désiré.
 
 * [SublimeCodeIntel](https://sublime.wbond.net/packages/SublimeCodeIntel) : Transforme Sublime en véritable IDE. Autorise le refactoring, une auto-complétion performance etc.
-
-### [Brackets](http://brackets.io/) 
-Un éditeur de code source créé par Adobe et très porté sur le développement web front-end. Un must have dans le genre. 
 
 ***
 
@@ -78,6 +81,9 @@ Permet de détecter la police utilisée sur une page web.
 
 * [Grunt](http://gruntjs.com/) :
 Basé sur un système de tâche. Une tâche peut être le renommage de fichier, la création d'une archive, la compilation d'un code etc. On peut alors définir différentes tâches à jouer succinctement. La release d'une application (compilation, minimisation, compression) s'effectue ainsi en une unique ligne de commande.
+
+* [Gulp](http://gulpjs.com/) :
+Alternative à Grunt.
 
 ***
 
