@@ -6,6 +6,9 @@ Un éditeur de code made-in Github pour le développement web.
 ### [Brackets](http://brackets.io/) 
 Un éditeur de code source créé par Adobe et très porté sur le développement web front-end. Un must have dans le genre. 
 
+### [PhpStorm](http://www.jetbrains.com/phpstorm/)
+Un IDE, un vrai, basé sur l'IDE Java de Jetbrains, IntelliJ IDEA. Je le trouve très puissant, il intégre automatiquement les gestionnaires de version (ex: lorsque vous ajoutez un dossier contenant un .svn par exemple, il le détecte et indique automatiquement par la suite les fichiers différents de leur version du dépôt). PhpStorm est la version dédiée au développement PHP, mais il existe également WebStorm, centrée sur le développement HTML / Javascript.
+
 ### [Sublime Text](http://www.sublimetext.com/)
 Un éditeur de code source universel pour tous les langages de programmation et les langages de scripts que vous pouvez imaginer. Sa grand force réside dans sa simplicité, sa légèreté et son système de plug-ins. Tous les plugins sont répertoriés [sur ce site](https://sublime.wbond.net/).
 
