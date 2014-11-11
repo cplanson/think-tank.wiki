@@ -1,0 +1,1 @@
+* Un site intéressant qui répertorie de façon argumentée quelques pratiques courantes en matières d'interface web qui sont trop souvent mal utilisées : http://www.doisjeutiliser.fr/
