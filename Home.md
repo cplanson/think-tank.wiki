@@ -12,7 +12,7 @@ Merci d'essayer de garder les articles propres et clairs !
 
 ## Bleu-bite
 
-> Marre de te faire rétamer la gueule par des collègues baveux et ignares à la pause ? Ras-le-bol de ce café dégueux que même Starbucks ne vendrait pas ? T'as envie de leur rétamer leur grande gueule sans rien connaître d'une technologie et de sa stack ?
+> Marre de te faire enfoncer par des collègues scabreux et ignares à la pause ? Ras-le-bol de ce café dégueu que même Starbucks ne vendrait pas ? T'as envie de leur rétamer leur grande gueule sans rien connaître d'une technologie et de sa stack ?
 >
 > Bienvenue dans la section des vrais bonhommes.
 
