@@ -1,0 +1,51 @@
+## Librairies
+
+### Graphique
+
+* [AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations) - Facilite la gestion des animations
+* [ButterKnife](http://jakewharton.github.io/butterknife/) - Permet d'accéder rapidement et de surveiller les éléments graphiques depuis le code
+
+> **Adrien** :star: :star: :star: :star: :star:
+> 
+> Un must pour moi ! Il fait gagner un temps fou en évitant les `findViewById()` disséminé dans le code.
+> 
+> Il permet également d'accrocher des observateurs de la même manière !
+
+* [CircleButton](https://github.com/markushi/android-circlebutton) - Un plugin pour obtenir des boutons ronds
+
+### Réseau
+
+* [Picasso](http://square.github.io/picasso/) - Facilite le téléchargement d'images distantes et leur intégration
+
+> **Adrien** :star: :star: :star: :star: :star:
+> 
+> Simple, efficace, complet, enfin une librairie comme on les aime !
+
+* [Retrofit](http://square.github.io/retrofit/) - Définit et construit une passerelle avec une API distante
+
+> **Adrien** :star: :star: :star: :star: :star:
+> 
+> Du même éditeur que Picasso. On définit uniquement une interface pour notre API, les URLs et c'est tout ! La sérialisation, la connexion et autres procédés sous-jacents se font sans aucune ligne de code ! 
+
+### Tactile
+
+* [OnSwipeListener](https://gist.github.com/nesquena/ed58f34791da00da9751) - Helper permettant de surveiller facilement des balayages
+
+## Environnement
+
+### IDE
+
+* [Android Studio](http://developer.android.com/sdk/index.html)
+
+> **Adrien** :star: :star: :star: :star:
+> 
+> Je trouve l'éditeur de Google complet, ce qui semble assez normal vu qu'ils sont les propriétaires de la plateforme. Néanmoins quelques bémoles à signaler : les options des menus sont parfois un peu obscures, l'émulateur a tendance à planter (un peu trop) souvent et l'utilisation de Gradle comme système de dépendances est une horreur.
+
+* Eclipse
+* Intellij Idea
+
+## Sur le web
+
+### Les incontournables
+
+* [Android Guides by CodePath](https://github.com/codepath/android_guides) - La Bible du développeur Android (en plus de la documentation officiel). Contient des dizaines de ressources et tutoriels
