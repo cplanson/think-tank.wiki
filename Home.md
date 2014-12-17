@@ -17,5 +17,5 @@ Merci d'essayer de garder les articles propres et clairs !
 >
 > Bienvenue dans la section des vrais bonhommes.
 
-* [[Bleu bite — HTML CSS]] **[In progress]**
+* [[Bleu bite — HTML CSS]]
 
