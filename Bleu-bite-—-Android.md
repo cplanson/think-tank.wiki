@@ -49,3 +49,11 @@
 ### Les incontournables
 
 * [Android Guides by CodePath](https://github.com/codepath/android_guides) - La Bible du développeur Android (en plus de la documentation officiel). Contient des dizaines de ressources et tutoriels
+
+### Inspirations
+
+* [Capptivate](http://capptivate.co/) - De magnifiques exemples d'applications mobiles
+* [Mobile Design Inspiration](http://inspirationmobile.tumblr.com/) - Encore ce qui se fait de mieux en matière de design mobile
+* [Mobile Patterns](http://www.mobile-patterns.com/) - Incroyables designs mobiles
+* [MobileVis](http://mobilev.is/) - Recense les plus belles façons d'afficher des données sur mobile et met également à disposition des tutoriels
+* [Pttrns](http://www.pttrns.com/) - Du beau design mobile (encore)
