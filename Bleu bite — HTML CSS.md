@@ -22,6 +22,7 @@
 > Une référence c'est sûr, à mes yeux. Mais pour l'avoir utilisé je n'en suis pas un grand fan. Il alourdit le site avec des multitudes de fonctionnalités inutiles. Egalement, faire du responsive design n'est pas si compliqué selon moi.
 
 * [Pure](http://purecss.io/) - Boilerplate CSS
+* [Skeleton](http://getskeleton.com/) - Boilerplate CSS léger
 * [Style](http://www.starbucks.com/static/reference/styleguide/) - Boilerplate CSS de Starbucks
 
 ### CMS
