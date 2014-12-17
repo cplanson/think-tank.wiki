@@ -1,7 +1,11 @@
 Bienvenue sur le think-tank wiki!
 
 Partagez ici vos articles/tutos
+
 Merci d'essayer de garder les articles propres et clairs !
+
++ Essayer de garder un ordre logique ou alphabétique dans vos articles
++ Toute notation a un maximum de 5 :wink: 
 
 ## Réservoir
 
