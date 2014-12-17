@@ -9,9 +9,7 @@ Merci d'essayer de garder les articles propres et clairs !
 
 ## Réservoir
 
-* [[Introduction à Vagrant]] - Une introduction à la solution Vagrant
-* [[MEAN Stack]] - Un tutoriel complet sur les solutions de la stack MEAN
-* [[Tool Stack]] - Ou les bons outils à avoir pour bien entamer un projet
+* [[La stack des beaux gosses]] - Ou les bons outils à avoir pour bien entamer un projet
 * [[[OLD] Outils de développement]] - Un amas de différentes ressources du web **[To remove]**
 * [[Bonnes pratiques et autres protips]] - Différentes bonnes pratiques **[In progress]**
 
@@ -24,3 +22,7 @@ Merci d'essayer de garder les articles propres et clairs !
 
 * [[Bleu bite — HTML CSS]]
 
+## Tutoriels
+
+* [[Introduction à Vagrant]] - Une introduction à la solution Vagrant
+* [[MEAN Stack]] - Un tutoriel complet sur les solutions de la stack MEAN
