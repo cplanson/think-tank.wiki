@@ -41,6 +41,7 @@
 
 * [Bower](http://bower.io/) - Permet de gérer l'ensemble de vos librairies sur un projet : mises à jour, dépendances...
 * [Chrome](http://www.google.com/chrome/) - Intègre une console de déboggage très puissante : possibilité de modifier le code au survol et de le persister, breakpoints etc. Inclut également une déboggage sur tout appareil Android distant
+* [FontPrep](https://github.com/briangonzalez/fontprep) - Permet d'intégrer rapidement des polices d'écritures dans sa page web
 * [Grunt](http://gruntjs.com/) - Gestionnaire de tâches. Inclut les compilateurs nécessaires à certains langages, des linters, des nettoyeurs etc.
 * [Gulp](http://gulpjs.com/) - Alternative à Grunt
 * [Safari](https://www.apple.com/safari/) - Cité ici car, comme Chrome, il intègre un outil dé déboggage de tout appareil iOS distant
