@@ -41,6 +41,7 @@
 
 * [Bower](http://bower.io/) - Permet de gérer l'ensemble de vos librairies sur un projet : mises à jour, dépendances...
 * [Grunt](http://gruntjs.com/) - Gestionnaire de tâches. Inclut les compilateurs nécessaires à certains langages, des linters, des nettoyeurs etc.
+* [Gulp](http://gulpjs.com/) - Alternative à Grunt
 * [Yeoman](http://yeoman.io/) - Facilite la mise en place d'un nouveau projet en créant l'ensemble des ressources dont vous avez besoin
 
 ### Indicateurs
@@ -49,6 +50,14 @@
 * [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - Mesure le temps de chargement de votre site pour mobile & web. Vous indique les points à améliorer pour obtenir un meilleur temps de réponse
 * [SCSS-Lint](https://github.com/causes/scss-lint) - Linter pour SCSS
 * [Woorank](http://www.woorank.com/) - Indique le taux de référencement de votre site. Fournit des instructions pour corriger celui-ci
+
+### Extensions Chrome
+
+* [Dimensions Legacy](https://chrome.google.com/webstore/detail/dimensions-legacy/hdmihohhdcbejdkidbfijmfehjbnmifk) - Permet de visualiser son site web sous différents affichages et supports.
+* [Emmet Re:View](http://re-view.emmet.io/) - Permet de créer des aperçus des différents breakpoints d'une page web.
+* [FontfaceNinja](https://chrome.google.com/webstore/detail/fontface-ninja/eljapbgkmlngdpckoiiibecpemleclhh)- Permet de détecter la police utilisée sur une page web.
+* [Measure Dimensions](https://chrome.google.com/webstore/detail/dimensions/baocaagndhipibgklemoalmkljaimfdj) - Permet de mesurer n'importe quel espace sur une page web.
+* [WhatFont?](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm) - Permet de détecter la police utilisée sur une page web.
 
 ## Alternatives
 
