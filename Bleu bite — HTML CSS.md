@@ -75,6 +75,7 @@
 
 ### Les incontournables
 
+* [Beautiful Open](http://beautifulopen.com/) - Recense l'ensemble des sites webs ayant mis leur code source à disposition
 * [Codrops](http://tympanus.net/codrops/) - Un incontournable dans son domaine. Publie de nombreux articles et tutoriels qui sont sources d'inspirations. Il est également très intéressant de jeter un oeil à leur "concentré" hebdomadaire.
 * [CSS-Tricks](http://css-tricks.com/) - Fournit de nombreux snippets et autres astuces pour produire du CSS propre
 * [Dribbble](https://dribbble.com/) - Le réseau social des designers. Très pratique pour trouver de l'inspiration pour son prochain projet
