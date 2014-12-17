@@ -7,7 +7,8 @@ Merci d'essayer de garder les articles propres et clairs !
 
 * [[Introduction à Vagrant]] - Une introduction à la solution Vagrant
 * [[MEAN Stack]] - Un tutoriel complet sur les solutions de la stack MEAN
-* [[Outils de développement]] - Un amas de différentes ressources du web **[In progress]**
+* [[Tool Stack]] - Ou les bons outils à avoir pour bien entamer un projet
+* [[[OLD] Outils de développement]] - Un amas de différentes ressources du web **[To remove]**
 * [[Bonnes pratiques et autres protips]] - Différentes bonnes pratiques **[In progress]**
 
 ## Bleu-bite
