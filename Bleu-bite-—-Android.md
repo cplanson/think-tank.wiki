@@ -1,5 +1,10 @@
 ## Librairies
 
+### Communication
+
+* [QuickBlox](http://quickblox.com/) - Solution de vidéo-chat
+* [TokBox](https://tokbox.com/) - Une autre solution de vidéo-chat
+
 ### Graphique
 
 * [AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations) - Facilite la gestion des animations
