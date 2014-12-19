@@ -66,6 +66,8 @@
 
 ### HTML
 
+* [Ace](http://ace.yoss.si/) - Alternative à Slim pour les amateurs de Go
+* [CoffeeKup](http://coffeekup.org/) - Alternative à Haml pour les développeurs CoffeeScript
 * [Haml](http://haml.info/) - Très apprécié par les amateurs de Ruby
 * [Jade](http://jade-lang.com/) - Supprime le système de balisage
 * [MarkDown](http://daringfireball.net/projects/markdown/) - Un des plus connus. Très pratique pour un formulaire de site web par exemple, car très facile à interpréter.
@@ -74,6 +76,8 @@
 ### CSS
 
 * [Less](http://lesscss.org/) - Se dispute la première place avec Sass en proposant une syntaxe différente
+* [MoreCSS](http://morecss.org/) - Allègre le code plus encore que Stylus
+* [Roole](http://roole.org/) - Une alternative au SASS
 * [SASS](http://sass-lang.com/) - La référence dans le milieu
 
 > **Adrien** :star: :star: :star: :star: :star:
