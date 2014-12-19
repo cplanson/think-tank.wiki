@@ -35,7 +35,7 @@
 
 * [Atom](https://atom.io/) - Un éditeur open-source lancé par Github
 * [Brackets](http://brackets.io/) - Editeur open-source d'Adobe
-* [Sublime Text](IDE - Sublime Text)
+* [Sublime Text](IDE — Sublime Text)
 
 ### Outils
 
