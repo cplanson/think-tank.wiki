@@ -11,6 +11,7 @@ Merci d'essayer de garder les articles propres et clairs !
 
 * [[La stack des beaux gosses]] - Ou les bons outils à avoir pour bien entamer un projet
 * [[Bonnes pratiques et autres protips]] - Différentes bonnes pratiques **[In progress]**
+* [[IDE — Sublime Text]]
 
 ## Bleu-bite
 
@@ -24,6 +25,5 @@ Merci d'essayer de garder les articles propres et clairs !
 
 ## Tutoriels
 
-* [[IDE — Sublime Text]]
 * [[Introduction à Vagrant]] - Une introduction à la solution Vagrant
 * [[MEAN Stack]] - Un tutoriel complet sur les solutions de la stack MEAN
