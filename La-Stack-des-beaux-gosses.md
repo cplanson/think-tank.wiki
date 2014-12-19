@@ -20,6 +20,11 @@ Offre différents compilateurs et transpileurs pour les langages web : SASS, Mar
 
 * [Zeal](http://zealdocs.org/) - Alternative de Dash pour Windows et Linux.
 
+## Intégration continue
+
+* [Travis CI](https://travis-ci.org/) - Builds continus pour dépôts Github
+* [Wercker](http://wercker.com/) - Builds, documentation et page personnelle
+
 ## Management
 
 * [PivotalTracker](www.pivotaltracker.com) - Application web pour la gestion de projets
