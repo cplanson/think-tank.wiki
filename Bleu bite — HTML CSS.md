@@ -96,6 +96,7 @@
 * [CSS-Tricks](http://css-tricks.com/) - Fournit de nombreux snippets et autres astuces pour produire du CSS propre
 * [Dribbble](https://dribbble.com/) - Le réseau social des designers. Très pratique pour trouver de l'inspiration pour son prochain projet
 * [Smashing Magazine](http://www.smashingmagazine.com/) - Publie des dizaines d'articles chaque jour sur l'actualité du monde HTML/CSS
+* [Web Field Manual](http://webfieldmanual.com/) - Un trousse à outils fantastique pour débuter dans le développement web
 
 ### Ressources gratuites
 
