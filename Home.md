@@ -10,7 +10,6 @@ Merci d'essayer de garder les articles propres et clairs !
 ## Réservoir
 
 * [[La stack des beaux gosses]] - Ou les bons outils à avoir pour bien entamer un projet
-* [[[OLD] Outils de développement]] - Un amas de différentes ressources du web **[To remove]**
 * [[Bonnes pratiques et autres protips]] - Différentes bonnes pratiques **[In progress]**
 
 ## Bleu-bite
