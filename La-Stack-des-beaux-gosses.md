@@ -1,5 +1,6 @@
 ## Communication
 
+* [FlowDock](https://www.flowdock.com/) - Concurrent à Slack
 * [HipChat](https://www.hipchat.com/) - Un logiciel de chat pour des équipes de développement
 * [Slack](https://slack.com/) - Logiciel de chat orienté échange dev team / clients
 
@@ -17,12 +18,22 @@ Offre différents compilateurs et transpileurs pour les langages web : SASS, Mar
 ## Documentation
 
 * [Dash](http://kapeli.com/dash) - Permet de télécharger différentes documentations (officielles ou non) sur des langages, frameworks, etc. existants, ceci afin de pouvoir les consulter en étant hors ligne.
-
 * [Zeal](http://zealdocs.org/) - Alternative de Dash pour Windows et Linux.
 
 ## Intégration continue
 
+La plupart des solutions proposées sont uniquement compatibles avec des dépôts hébergés par Github ou Bitbucket.
+
+* [Cocoapods](http://cocoapods.org/) - Surveille les dépendances Objective-C
+* [Code Climate](https://codeclimate.com/) - Evaluation du code : complexité, propreté etc.
+* [Codecov](https://codecov.io/) - Taux de couverture
+* [Codeship](https://codeship.com/) - Une référence dans le milieu
+* [Corveralls](https://coveralls.io/) - Permet un suivi du taux de couverture
+* [David](https://david-dm.org/) - Surveille les dépendances JS
+* [Gemnasium](https://gemnasium.com/) - Surveille les dépendances pour plusieurs langages
+* [Requires.io](https://requires.io/) - Surveille les dépendances Python
 * [Travis CI](https://travis-ci.org/) - Builds continus pour dépôts Github
+* [VersionEye](https://www.versioneye.com/) - Surveille les dépendances pour plusieurs langages
 * [Wercker](http://wercker.com/) - Builds, documentation et page personnelle
 
 ## Management
