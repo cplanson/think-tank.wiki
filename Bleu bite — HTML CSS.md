@@ -13,6 +13,7 @@
 
 ### CSS
 
+* [Bitters](http://bitters.bourbon.io/) - Boilerplate CSS
 * [Bootstrap](http://getbootstrap.com/) - Un des patrons de la maison. Produit par Twitter et en concurrence directe avec Foundation
 * [Bourbon](http://bourbon.io/) - Librairie SASS très connu parmi les amateurs de Ruby
 * [Foundation](http://foundation.zurb.com/) - Un des monstres dans son domaine. Englobe de nombreuses fonctionnalités CSS
@@ -21,9 +22,11 @@
 > 
 > Une référence c'est sûr, à mes yeux. Mais pour l'avoir utilisé je n'en suis pas un grand fan. Il alourdit le site avec des multitudes de fonctionnalités inutiles. Egalement, faire du responsive design n'est pas si compliqué selon moi.
 
-* [Pure](http://purecss.io/) - Boilerplate CSS
-* [Skeleton](http://getskeleton.com/) - Boilerplate CSS léger
-* [Style](http://www.starbucks.com/static/reference/styleguide/) - Boilerplate CSS de Starbucks
+* [Neat](http://neat.bourbon.io/) - Librairie responsive légère ; par les éditeurs de Bourbon
+* [Pure](http://purecss.io/) - Librairie CSS
+* [Refills](http://refills.bourbon.io/) - Librairie de composants CSS
+* [Skeleton](http://getskeleton.com/) - Librairie responsive CSS léger
+* [Style](http://www.starbucks.com/static/reference/styleguide/) - Librairie CSS de Starbucks
 
 ### CMS
 
@@ -36,6 +39,7 @@
 * [Atom](https://atom.io/) - Un éditeur open-source lancé par Github
 * [Brackets](http://brackets.io/) - Editeur open-source d'Adobe
 * **[Sublime Text](IDE — Sublime Text)**
+* [WebStorm](https://www.jetbrains.com/webstorm/) - Le petit dernier de chez Intellij Idea
 
 ### Outils
 
