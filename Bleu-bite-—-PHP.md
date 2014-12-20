@@ -31,4 +31,4 @@
 
 ## Alternatives
 
-* [Hack](http://hacklang.org/) - Provenant des bureaux de Facebook. Un sur-langage statique compilation en PHP. Disponible sous les systèmes UNIX pour l'instant
+* [Hack](http://hacklang.org/) - Provenant des bureaux de Facebook. Un sur-langage statique compilant en PHP. Disponible sous les systèmes UNIX pour l'instant
