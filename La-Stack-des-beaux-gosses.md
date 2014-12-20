@@ -64,3 +64,7 @@ La plupart des solutions proposées sont uniquement compatibles avec des dépôt
 
 * Github [Mac](https://mac.github.com/) [Windows](https://windows.github.com/) -
 Offre une interface pour gérer un dépôt Github. Fonctionne aussi pour des dépôts Git autres (avec toutefois un risque potentiel, mais faible, d'erreurs).
+
+## En vrac
+
+* [Shields IO](http://shields.io/) - Permet de créer des badges de suivi continu pour ses dépôts
