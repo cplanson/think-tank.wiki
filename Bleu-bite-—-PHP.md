@@ -28,3 +28,7 @@
 > Un IDE, un vrai, basé sur l'IDE Java de Jetbrains, IntelliJ IDEA. Je le trouve très puissant, il intégre automatiquement les gestionnaires de version (ex: lorsque vous ajoutez un dossier contenant un .svn par exemple, il le détecte et indique automatiquement par la suite les fichiers différents de leur version du dépôt).
 > 
 > PhpStorm est la version dédiée au développement PHP, mais il existe également WebStorm, centrée sur le développement HTML / Javascript.
+
+## Alternatives
+
+* [Hack](http://hacklang.org/) - Provenant des bureaux de Facebook. Un sur-langage statique compilation en PHP. Disponible sous les systèmes UNIX pour l'instant
