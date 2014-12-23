@@ -18,6 +18,7 @@ Offre différents compilateurs et transpileurs pour les langages web : SASS, Mar
 ## Documentation
 
 * [Dash](http://kapeli.com/dash) - Permet de télécharger différentes documentations (officielles ou non) sur des langages, frameworks, etc. existants, ceci afin de pouvoir les consulter en étant hors ligne.
+* [Velocity](https://velocity.silverlakesoftware.com/) - Dash pour Windows
 * [Zeal](http://zealdocs.org/) - Alternative de Dash pour Windows et Linux.
 
 ## Intégration continue
