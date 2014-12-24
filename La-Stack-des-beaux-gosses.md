@@ -65,6 +65,7 @@ La plupart des solutions proposées sont uniquement compatibles avec des dépôt
 
 * Github [Mac](https://mac.github.com/) [Windows](https://windows.github.com/) -
 Offre une interface pour gérer un dépôt Github. Fonctionne aussi pour des dépôts Git autres (avec toutefois un risque potentiel, mais faible, d'erreurs).
+* [Tower](http://www.git-tower.com/) - Interface de gestion de n'importe quel dépôt Git. Uniquement pour Mac
 
 ## En vrac
 
