@@ -32,6 +32,7 @@ La plupart des solutions proposées sont uniquement compatibles avec des dépôt
 * [Corveralls](https://coveralls.io/) - Permet un suivi du taux de couverture
 * [David](https://david-dm.org/) - Surveille les dépendances JS
 * [Gemnasium](https://gemnasium.com/) - Surveille les dépendances pour plusieurs langages
+* [Hound](https://houndci.com/) - Formatteur de code pour Ruby, JS et CoffeeScript
 * [Requires.io](https://requires.io/) - Surveille les dépendances Python
 * [Travis CI](https://travis-ci.org/) - Builds continus pour dépôts Github
 * [VersionEye](https://www.versioneye.com/) - Surveille les dépendances pour plusieurs langages
