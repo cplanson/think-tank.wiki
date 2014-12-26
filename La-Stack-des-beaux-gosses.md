@@ -40,6 +40,7 @@ La plupart des solutions proposées sont uniquement compatibles avec des dépôt
 ## Management
 
 * [PivotalTracker](www.pivotaltracker.com) - Application web pour la gestion de projets
+* [Producteev](https://www.producteev.com/) - Solution de management portable : disponible via une interface web, application mobile et une application bureau
 * [Trello](https://trello.com/) - Application web pour la gestion de projets
 
 > **Adrien** :star: :star: :star: :star: :star:
