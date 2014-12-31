@@ -61,6 +61,13 @@ La plupart des solutions proposées sont uniquement compatibles avec des dépôt
 > Il est un peu difficile à prendre en main au début mais la situation se débloque rapidement par la suite.
 
 * [Docker](https://www.docker.com/) - Un concurrent de Vagrant (fonctionnant sous Linux)
+* [FilePicker](https://www.filepicker.io/) - Permet l'upload de tout type de fichiers et vers n'importe quelle interface (Amazon, Dropbox etc.) de façon simple
+
+> **Adrien** :star: :star: :star: :star:
+> 
+> La documentation n'est pas très claire mais une fois l'outil en main, on gagne un temps précieux.
+> L'interface web laisse un peu à désirer mais ça en vaut la peine.
+
 * **[Vagrant](https://github.com/cplanson/think-tank/wiki/Introduction-%C3%A0-Vagrant)**
 
 ## Versionnage
