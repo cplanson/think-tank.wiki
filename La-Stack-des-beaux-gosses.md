@@ -31,6 +31,7 @@ Offre différents compilateurs et transpileurs pour les langages web : SASS, Mar
 
 La plupart des solutions proposées sont uniquement compatibles avec des dépôts hébergés par Github ou Bitbucket.
 
+* [CircleCI](circleci.com) - Offre la possibilité d'avoir des builds en parallèle
 * [Cocoapods](http://cocoapods.org/) - Surveille les dépendances Objective-C
 * [Code Climate](https://codeclimate.com/) - Evaluation du code : complexité, propreté etc.
 * [Codecov](https://codecov.io/) - Taux de couverture
