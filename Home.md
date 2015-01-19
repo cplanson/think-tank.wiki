@@ -28,3 +28,6 @@ Merci d'essayer de garder les articles propres et clairs !
 
 * [[Introduction à Vagrant]] - Une introduction à la solution Vagrant
 * [[MEAN Stack]] - Un tutoriel complet sur les solutions de la stack MEAN
+
+## Exercices
+* [[perfect bits]] - Un exercice proposé par acadet
