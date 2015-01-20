@@ -32,12 +32,14 @@ Puisqu'une approche naïve ne semble pas faisable, il faut se concentrer sur le 
 Considérons donc un intervalle de la forme [0;2^n]. L'avantage de cet intervalle, c'est qu'il est très facile à considérer d'un point de vue binaire, tous les nombres qui sont dedans sont ceux qui ont leur bit de poids fort avant le n-ième (plus 2^n, dont le bit de poids fort est le n+1-ième), qui ont donc la forme [01]{n}, au sens des regexp, c'est-à-dire n fois 0 ou 1. Le nombre de ces entiers qui ont un nombre de bits à 1 qui est un carré parfait est donc l'ensemble des nombres binaires de taille n qui ont un carré parfait de 1. On considère donc tous les carrés parfaits _i_ entre 1 et n et on calcule le nombre de nombre de taille n qui ont _i_ bits à 1. Il s'agit de dénombrement classique, et le nombre d'entiers de taille n qui ont _i_ bits à 1 est tout simplement C(n, i) (i parmi n). 
 
 Pour un intervalle du type [0;2^n], on a donc : 
-`perfectBits(0, 2^n):
+```
+perfectBits(0, 2^n):
   somme <-- 0;
   i <-- 1; // 2^n contient 1 bit à 1, qui est un carré parfait, et n'est pas compté
   tant que i * i <= n:
     somme <-- somme + C(n, i*i);
-  retourner somme;`
+  retourner somme;
+```
 
 Bon maintenant qu'on a notre solution pour ces intervalles, comment généraliser à n'importe quel intervalle ? Pour la borne inférieure, ce n'est pas très compliqué : le nombre d'entiers recherchés sur [a;b] est assez évidemment égal au nombre d'entiers recherchés sur [0;b] moins le nombre d'entiers recherchés sur [0;a-1]. 
 
