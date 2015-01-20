@@ -48,5 +48,5 @@ Reste la borne supérieure. Et c'est là que ça pose problème. Pourquoi ? Parc
 En gros, on décompose b sous sa forme binaire pour rester inférieur et on décale le nombre de bits à 1 souhaité de 1 à chaque fois afin de conserver le total exact. 
 
 # Remarques
-* Si vous voulez implanter le code, n'utilisez pas la version récursive des combinaisons (c(n, k) = c(n-1, k-1) + c(n, k-1)), ça fait exploser la stack.
+* Si vous voulez implémenter le code, n'utilisez pas la version récursive des combinaisons (c(n, k) = c(n-1, k-1) + c(n, k-1)), ça fait exploser la stack.
 * Je mettrai mon code à disposition (en C) dès que j'y penserai.
