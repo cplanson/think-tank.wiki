@@ -15,7 +15,7 @@ Par exemple : perfectBits(5, 10) = 1, car
    * 7 = 0111  => 3 n'est pas un carré parfait
    * 8 = 1000  => 1 est un carré parfait
    * 9 = 1001  => 2 n'est pas un carré parfait
-   *10 = 1010  => 2 n'est pas un carré parfait
+   * 10 = 1010  => 2 n'est pas un carré parfait
 
 On peut vérifier le résultat sur le site http://perfect-bits.coshx.com/ .
 Pour notre exemple : http://perfect-bits.coshx.com/?a=5&b=10 renvoie bien 1.
