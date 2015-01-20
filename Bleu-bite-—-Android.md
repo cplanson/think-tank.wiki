@@ -17,6 +17,7 @@
 > Il permet également d'accrocher des observateurs de la même manière !
 
 * [CircleButton](https://github.com/markushi/android-circlebutton) - Un plugin pour obtenir des boutons ronds
+* [Crouton](https://github.com/keyboardsurfer/Crouton) - Un système de `Toast` amélioré
 
 ### Réseau
 
