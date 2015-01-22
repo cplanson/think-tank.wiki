@@ -18,6 +18,7 @@
 
 * [CircleButton](https://github.com/markushi/android-circlebutton) - Un plugin pour obtenir des boutons ronds
 * [Crouton](https://github.com/keyboardsurfer/Crouton) - Un système de `Toast` amélioré
+* [RoundedImageView](https://github.com/vinc3m1/RoundedImageView) - Appliquer des bordures rondes aux images
 
 ### Réseau
 
@@ -54,6 +55,7 @@
 
 ### Les incontournables
 
+* [Android Best practices](https://github.com/futurice/android-best-practices) - Quelques très bons best practices
 * [Android Guides by CodePath](https://github.com/codepath/android_guides) - La Bible du développeur Android (en plus de la documentation officiel). Contient des dizaines de ressources et tutoriels
 
 ### Inspirations
