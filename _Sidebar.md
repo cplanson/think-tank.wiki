@@ -16,4 +16,4 @@
 
 ## Exercices
 
-* [[perfect bits]]
+* [[Perfect Bits]]
