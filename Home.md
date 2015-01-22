@@ -10,8 +10,7 @@ Merci d'essayer de garder les articles propres et clairs !
 ## Réservoir
 
 * [[La stack des beaux gosses]] - Ou les bons outils à avoir pour bien entamer un projet
-* [[Bonnes pratiques et autres protips]] - Différentes bonnes pratiques **[In progress]**
-* [[IDE — Sublime Text]]
+* [[Un peu de lecture]] - N'a jamais fait de mal
 
 ## Bleu-bite
 
@@ -23,6 +22,7 @@ Merci d'essayer de garder les articles propres et clairs !
 * [[Bleu bite — Android]]
 * [[Bleu bite — HTML CSS]]
 * [[Bleu bite — PHP]]
+* [[Bleu bite — Sublime Text]]
 
 ## Tutoriels
 
