@@ -1,13 +1,14 @@
 ## Réservoir
 
 * [[La stack des beaux gosses]]
-* [[IDE — Sublime Text]]
+* [[Un peu de lecture]]
 
 ## Bleu-bite
 
 * [[Bleu bite — Android]]
 * [[Bleu bite — HTML CSS]]
 * [[Bleu bite — PHP]]
+* [[Bleu bite — Sublime Text]]
 
 ## Tutoriels
 
