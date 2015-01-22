@@ -124,3 +124,8 @@
 * [Awwwards](http://www.awwwards.com/) - Recense les plus beaux sites du web. Organise également une compétition chaque mois pour récompenser le site atteignant les meilleurs performances HTMl / CSS
 * [Niice](https://niice.co/) - Moteur de recherche "ayant du goût". Recherche sur les sites de design les plus fréquentés comme Behance, Dribbble etc.
 * [The Design Inspiration](http://thedesigninspiration.com/) - Les plus belles créations graphiques du Net
+
+### Egalement
+
+* [DoisJeUtiliser](http://www.doisjeutiliser.fr/) - Contre-exemples illustrés
+* [WTF HTML CSS](http://wtfhtmlcss.com/) - Liste les propriétés les plus saugrenues du web et leur solution
