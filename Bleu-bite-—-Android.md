@@ -7,7 +7,7 @@
 
 ### Graphique
 
-* [AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations) - Facilite la gestion des animations
+* [AndroidViewAnimations](https://github.com/daimajia/AndroidViewAnimations) - Facilite la mise en place des animations
 * [ButterKnife](http://jakewharton.github.io/butterknife/) - Permet d'accéder rapidement et de surveiller les éléments graphiques depuis le code
 
 > **Adrien** :star: :star: :star: :star: :star:
@@ -50,6 +50,14 @@
 
 * Eclipse
 * Intellij Idea
+
+### Système
+
+* [RetroLambda](https://github.com/orfjackal/retrolambda) - Permet l'utilisation des lambda fonctions en Android
+
+> **Adrien** :star: :star: :star: :star: :star:
+> 
+> Je ferais l'amour à ce gars si cela m'était possible.
 
 ## Sur le web
 
