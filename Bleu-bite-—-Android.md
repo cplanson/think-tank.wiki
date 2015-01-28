@@ -19,6 +19,11 @@
 * [CircleButton](https://github.com/markushi/android-circlebutton) - Un plugin pour obtenir des boutons ronds
 * [Crouton](https://github.com/keyboardsurfer/Crouton) - Un système de `Toast` amélioré
 * [RoundedImageView](https://github.com/vinc3m1/RoundedImageView) - Appliquer des bordures rondes aux images
+* [SmoothProgressBar](https://github.com/castorflex/SmoothProgressBar) - Une `ProgressBar` améliorée et personnalisable
+
+> **Adrien** :star: :star: :star: :star: :star:
+> 
+> Impeccable comme librairie. Made in France de surcroît :)
 
 ### Réseau
 
