@@ -13,16 +13,21 @@
 
 ### CSS
 
+* [Base CSS](http://www.basscss.com/) - Boilerplate
 * [Bitters](http://bitters.bourbon.io/) - Boilerplate CSS
 * [Bootstrap](http://getbootstrap.com/) - Un des patrons de la maison. Produit par Twitter et en concurrence directe avec Foundation
 * [Bourbon](http://bourbon.io/) - Librairie SASS très connu parmi les amateurs de Ruby
+* [Cardinal CSS](http://cardinalcss.com/) - Boilerplate
+* [Concise](http://concisecss.com/) - Boilerplate
 * [Foundation](http://foundation.zurb.com/) - Un des monstres dans son domaine. Englobe de nombreuses fonctionnalités CSS
 
 > **Adrien** :star: :star: :star:
 > 
 > Une référence c'est sûr, à mes yeux. Mais pour l'avoir utilisé je n'en suis pas un grand fan. Il alourdit le site avec des multitudes de fonctionnalités inutiles. Egalement, faire du responsive design n'est pas si compliqué selon moi.
 
+* [Furtive](http://furtive.co/) - Boilerplate
 * [Neat](http://neat.bourbon.io/) - Librairie responsive légère ; par les éditeurs de Bourbon
+* [Power to CSS](http://powertoweb.com/powertocss/) - Boilerplate
 * [Pure](http://purecss.io/) - Librairie CSS
 * [Refills](http://refills.bourbon.io/) - Librairie de composants CSS
 * [Skeleton](http://getskeleton.com/) - Librairie responsive CSS léger
