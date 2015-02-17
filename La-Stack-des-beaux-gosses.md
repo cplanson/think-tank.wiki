@@ -7,6 +7,7 @@
 > Ma préférence quand je veux chatter avec quelqu'un, que ce soit pour le boulot ou perso. Ne demande aucune inscription, le pied par rapport à Skype.
 
 * [FlowDock](https://www.flowdock.com/) - Concurrent à Slack
+* [Gitter](https://gitter.im/) - Solution de chat pour dépôts Github
 * [HipChat](https://www.hipchat.com/) - Un logiciel de chat pour des équipes de développement
 * [Slack](https://slack.com/) - Logiciel de chat orienté échange dev team / clients
 
