@@ -2,6 +2,12 @@
 
 ### Communication
 
+* [EventBus](https://github.com/greenrobot/EventBus) - Un système de bus d'évènements performant et simple d'utilisation
+
+> **Adrien** :star: :star: :star: :star: :star:
+> 
+> A utiliser sans modération pour faciliter la communication entre ses composants vue-contrôle.
+
 * [QuickBlox](http://quickblox.com/) - Solution de vidéo-chat
 * [TokBox](https://tokbox.com/) - Une autre solution de vidéo-chat
 
@@ -12,10 +18,11 @@
 
 > **Adrien** :star: :star: :star: :star: :star:
 > 
-> Un must pour moi ! Il fait gagner un temps fou en évitant les `findViewById()` disséminé dans le code.
+> Un must pour moi ! Il fait gagner un temps fou en évitant les `findViewById()` disséminés dans le code.
 > 
 > Il permet également d'accrocher des observateurs de la même manière !
 
+* [Calligraphy](https://github.com/chrisjenx/Calligraphy) - Permet d'utiliser n'importe quelle police d'écriture
 * [CircleButton](https://github.com/markushi/android-circlebutton) - Un plugin pour obtenir des boutons ronds
 * [Crouton](https://github.com/keyboardsurfer/Crouton) - Un système de `Toast` amélioré
 * [RoundedImageView](https://github.com/vinc3m1/RoundedImageView) - Appliquer des bordures rondes aux images
