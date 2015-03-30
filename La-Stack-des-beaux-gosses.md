@@ -32,7 +32,7 @@ Offre différents compilateurs et transpileurs pour les langages web : SASS, Mar
 
 La plupart des solutions proposées sont uniquement compatibles avec des dépôts hébergés par Github ou Bitbucket.
 
-* [CircleCI](circleci.com) - Offre la possibilité d'avoir des builds en parallèle
+* [CircleCI](http://circleci.com) - Offre la possibilité d'avoir des builds en parallèle
 * [Code Climate](https://codeclimate.com/) - Evaluation du code : complexité, propreté etc.
 * [Codecov](https://codecov.io/) - Taux de couverture
 * [Codeship](https://codeship.com/) - Une référence dans le milieu
