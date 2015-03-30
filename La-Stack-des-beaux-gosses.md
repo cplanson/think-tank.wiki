@@ -39,9 +39,13 @@ La plupart des solutions proposées sont uniquement compatibles avec des dépôt
 * [Codeship](https://codeship.com/) - Une référence dans le milieu
 * [Corveralls](https://coveralls.io/) - Permet un suivi du taux de couverture
 * [David](https://david-dm.org/) - Surveille les dépendances JS
+* [Dploy](http://dploy.io/) - Solution de déploiement
+* [Drone](https://drone.io/) - Bug tracker
 * [Gemnasium](https://gemnasium.com/) - Surveille les dépendances pour plusieurs langages
 * [Hound](https://houndci.com/) - Formatteur de code pour Ruby, JS et CoffeeScript
+* [Magnum](https://magnum-ci.com/) - Une autre solution d'intégration continue
 * [Requires.io](https://requires.io/) - Surveille les dépendances Python
+* [Ship](https://ship.io/) - Solution d'intégration continue pour développement mobile
 * [Travis CI](https://travis-ci.org/) - Builds continus pour dépôts Github
 * [VersionEye](https://www.versioneye.com/) - Surveille les dépendances pour plusieurs langages
 * [Wercker](http://wercker.com/) - Builds, documentation et page personnelle
