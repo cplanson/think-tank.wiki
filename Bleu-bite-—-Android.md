@@ -25,6 +25,7 @@
 * [Calligraphy](https://github.com/chrisjenx/Calligraphy) - Permet d'utiliser n'importe quelle police d'écriture
 * [CircleButton](https://github.com/markushi/android-circlebutton) - Un plugin pour obtenir des boutons ronds
 * [Crouton](https://github.com/keyboardsurfer/Crouton) - Un système de `Toast` amélioré
+* [DialogPlus](https://github.com/orhanobut/dialogplus) - `Dialog` amélioré
 * [RoundedImageView](https://github.com/vinc3m1/RoundedImageView) - Appliquer des bordures rondes aux images
 * [SmoothProgressBar](https://github.com/castorflex/SmoothProgressBar) - Une `ProgressBar` améliorée et personnalisable
 
@@ -77,6 +78,11 @@
 
 * [Android Best practices](https://github.com/futurice/android-best-practices) - Quelques très bons best practices
 * [Android Guides by CodePath](https://github.com/codepath/android_guides) - La Bible du développeur Android (en plus de la documentation officiel). Contient des dizaines de ressources et tutoriels
+
+### Tutoriels
+
+* [Intégration continue avec Jenkins CI](http://www.coshx.com/blog/2015/03/31/android-continuous-integration-using-gradle-android-studio-and-jenkins)
+* [Utiliser les lambda fonctions en développement Android](http://www.coshx.com/blog/2015/03/25/use-java-8s-lambda-functions-in-android)
 
 ### Inspirations
 
