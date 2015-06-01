@@ -78,6 +78,7 @@
 
 * [Android Best practices](https://github.com/futurice/android-best-practices) - Quelques très bons best practices
 * [Android Guides by CodePath](https://github.com/codepath/android_guides) - La Bible du développeur Android (en plus de la documentation officiel). Contient des dizaines de ressources et tutoriels
+* [Awesome Android UI](https://github.com/wasabeef/awesome-android-ui) – Rassemble tous les plugins indispensables a votre UI
 
 ### Tutoriels
 
