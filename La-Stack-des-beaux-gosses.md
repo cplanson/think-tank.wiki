@@ -91,4 +91,5 @@ Offre une interface pour gérer un dépôt Github. Fonctionne aussi pour des dé
 ## En vrac
 
 * [Shields IO](http://shields.io/) - Permet de créer des badges de suivi continu pour ses dépôts
+* [Stackshare](http://stackshare.io/) - Liste les différentes stacks de start-ups et de grandes entreprises
 * [Stewie](https://github.com/coshx/stewie) - Style guides de chez Coshx Labs
