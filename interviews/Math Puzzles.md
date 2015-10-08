@@ -15,3 +15,17 @@ Let `D` the current duration. People are represented using their respective dura
 **So, the minimum time is 17 mins.**
 
 The trick is here to send the fastest people first instead of sending the slowest ones.
+
+### You have 2 torches. Burning them completely takes one hour. They do not burn at a continuous pace: burning half of a torch does not take 30 mins. How do you measure 45mins using them?
+
+Light the two edges of T1. In the meantime, light T2. When T1 is consumed, you know it has taken 30mins. Light the other edge of T2. When T2 is consumed, it has taken an extra 15 mins, then 45mins.
+
+### You have 12 balls. They all look like the same and have the same weight, expect one. You have no idea if this lame ball is lighter or heavier. You have a 2-plate scale.  How many minimum weighing do you need to find the former ball?
+
+Split the balls into two 6-ball groups and weight them (**1**). Pick a random group and, split it equally (3/3) weight it again (**2**). If you have the same weight you can figure out if the lame ball was in the other group and if it is heavier or lighter (thanks to **1**). If you take the other group, follow the same method (3vs3).
+
+To go further, you must know if our guy is heavier or lighter. According to the group you chose at **2**, do the other weighing (**3**). 
+
+Now, split the 3-ball group in 2 (1vs2) and take a normal ball from the another group. Weigh 2vs2 (**4**). If you are lucky, you matched the lame ball and the one you just opted for, from another group (and you know which one it is). Then you guess which ball is the lame one. Otherwise, you need to another weighing.
+
+**So the minimum weighing is 4.** It is 3 if you start the problem knowing if the lame ball is heavier or lighter.
