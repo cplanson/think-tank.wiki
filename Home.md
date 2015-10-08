@@ -37,3 +37,4 @@ Merci d'essayer de garder les articles propres et clairs !
 > Helping you preparing your interviews.
 
 * [[General programming questions]]
+* [[Math puzzles]]
