@@ -18,3 +18,8 @@
 ## Exercices
 
 * [[Perfect Bits]]
+
+## Interviews
+
+* [[General programming questions]]
+* [[Math puzzles]]
