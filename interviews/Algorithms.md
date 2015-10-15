@@ -1,5 +1,15 @@
 ## Fibonacci
 
+I-don't-give-a-shit-about-the-job form:
+
+```ruby 
+def fibo(n)
+  return 0 if n == 0
+  return 1 if n == 1
+  return fibo(n - 1) + fibo(n - 2)
+end
+```
+
 Iterative form:
 
 ```ruby
@@ -50,3 +60,37 @@ def pow(x, y)
   end  
 end
 ```
+
+## Suppose you have a stream. Only integers show up from that stream. This stream is duper long. You know there is a number appearing more than N/2, with N the size of that stream. Provide an algorithm that returns what this number is.
+
+We also assume the following:
+
+* You can manipulate a `Stream` object. It offers two methods `getNext()` and `hasNext()`.
+
+```ruby
+def get_number(stream)
+  current_number = -1 # Potential number we are looking for 
+  current_sub_length = 0 # Number of appearances in the substring
+  current_length = 0 # Inspected substring's length
+  
+  while stream.hasNext()
+    n = stream.getNext()
+    
+    if n == current_number || current_number == -1
+      current_sub_length += 1
+    else if current_sub_length < current_length / 2
+      # Number showed up less than current_length / 2
+      # Simply toss it out and reset the substring
+      current_sub_length = 0
+      current_length = 0
+      current_number = n
+    end 
+    
+    current_length += 1  
+  end
+  
+  current_number
+end
+```
+
+Here is the trick: if a number does not show up `tmp_length/2` in the current substring, it is not a candidate anymore. 
