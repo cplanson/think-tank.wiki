@@ -73,12 +73,12 @@ def get_number(stream)
   current_sub_length = 0 # Number of appearances in the substring
   current_length = 0 # Inspected substring's length
   
-  while stream.hasNext()
-    n = stream.getNext()
+  while stream.has_next()
+    n = stream.get_next()
     
     if n == current_number || current_number == -1
       current_sub_length += 1
-    else if current_sub_length < current_length / 2
+    elsif current_sub_length < current_length / 2
       # Number showed up less than current_length / 2
       # Simply toss it out and reset the substring
       current_sub_length = 0
@@ -119,5 +119,49 @@ def biggest_sum(a)
     end
     
     outcome
+end
+```
+
+## How do you store an integer tree into a string? Provide the parsing algorithm as well. Any node in this tree has n children.
+
+JSON or XML are viable answers. However, you can streamline the outcome.
+
+![Tree structure](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Binary_tree.svg/192px-Binary_tree.svg.png)
+
+A representation of this tree would be:
+
+```
+2;7;2>6;5>11>>>5;9;4
+```
+
+`;` is a delimiter ; `>` denotes we are moving back into the tree view.
+
+```ruby
+def parse_tree(string)
+  buffer = nil
+  current_node = nil
+  tree = Tree.new
+  
+  string.each_char |c|
+    if c == ';'
+      n = Node.new buffer.to_i
+      
+      if current_node.nil?
+        tree.root = n
+      else
+        current_node.addChild n
+      end
+      
+      current_node = n
+      buffer = nil
+    elsif c == '>'
+      current_node = current_node.parent
+    else
+      buffer = "" if buffer.nil?
+      buffer += c
+    end  
+  end
+  
+  tree
 end
 ```
