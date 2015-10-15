@@ -94,3 +94,30 @@ end
 ```
 
 Here is the trick: if a number does not show up `tmp_length/2` in the current substring, it is not a candidate anymore. 
+
+## You have an integer array. It includes both positive and negative numbers. Return the sub-array with the greatest sum.
+
+```ruby
+def biggest_sum(a) 
+    max = 0
+    outcome = []
+    sum = 0
+    tmp = []
+    
+    a.each |e|
+      if e < 0
+        if max < sum
+          max = sum
+          outcome = tmp
+        end
+        tmp = []
+        sum = 0
+      else
+        sum += e
+        tmp << e
+      end
+    end
+    
+    outcome
+end
+```
