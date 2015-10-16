@@ -26,6 +26,8 @@ Matthieu: Your answer is correct if you have only one torch, which is not said. 
 
 Light the two edges of T1. In the meantime, light T2. When T1 is consumed, you know it has taken 30mins. Light the other edge of T2. When T2 is consumed, it has taken an extra 15 mins, then 45mins.
 
+Matthieu: I think you do not really get what torches are. From https://en.wikipedia.org/wiki/Torch Wikipedia, "A torch is a stick with combustible material at one end". You DO NOT light them at both ends, first because you would hurt yourself, and also because you won't succeed in burning the other end. Also, you do not rely on torches to measure time, it's a really bad idea.
+
 ***
 
 ### You have 12 balls. They all look like the same and have the same weight, expect one. You have no idea if this lame ball is lighter or heavier. You have a 2-plate scale.  How many minimum weighing do you need to find the former ball?
