@@ -22,5 +22,6 @@
 ## Interviews
 
 * [[General programming questions]]
+* [[Algorithms]]
 * [[Math puzzles]]
 * [[.NET]]
