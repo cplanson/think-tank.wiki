@@ -43,7 +43,7 @@ Now, split the 3-ball group in 2 (1vs2) and take a normal ball from the another 
 Matthieu: Wrong ! It is 3 in both case, but it is a little bit tricky without knowing if it is heavier or kighter.
 Here is how to do it: suppose balls have number 1,2,3,4,5,6,7,8,9,A,B,C (12 balls). Now, I will note groups like words, and use < and > to describe if a group is heavier or lighter than another one (for example 12 > 34 if balls 1 and 2 are down on the scale with 3 and 4 on the other side (thus up on the scale)).
 
-`
+```
 Weigh 1234 and 5678:  
   If 1234 > 5678:  
     weigh 295 and 463: (we know 9 is not the lame ball)  
@@ -69,5 +69,5 @@ Weigh 1234 and 5678:
          if 9 = A: the lame ball is B  
        if 9A < B1: weigh 9 and A again, just permute the order above (lame ball is A in the first case, 9 in the second)  
        if 9A = B1: the lame ball is C  
-`
+```
 Here we are, only 3 weighings without knowing if the ball is lighter or heavier.
