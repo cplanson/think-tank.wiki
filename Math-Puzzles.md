@@ -44,30 +44,30 @@ Matthieu: Wrong ! It is 3 in both case, but it is a little bit tricky without kn
 Here is how to do it: suppose balls have number 1,2,3,4,5,6,7,8,9,A,B,C (12 balls). Now, I will note groups like words, and use < and > to describe if a group is heavier or lighter than another one (for example 12 > 34 if balls 1 and 2 are down on the scale with 3 and 4 on the other side (thus up on the scale)).
 
 `
-Weigh 1234 and 5678:
-  If 1234 > 5678:
-    weigh 295 and 463: (we know 9 is not the lame ball)
-      if 295 > 463, then the lame ball is 2 or 6 (the other balls would be heavier and lighter at the same time considering that 1234 > 5678)
-        weigh 2 and 1: (1 is not the lame ball)
-          if 2 = 1: the lame ball is 6
-          if 2 != 1: the lame ball is 2
-      if 295 < 463, then the lame ball is 3, 4 or 5:
-        weigh 3 and 4: (because they are on the same side of the scale)
-          if 3 < 4: the lame ball is 4 (the lame ball is either 3 or 4, and since 1234 > 5678, the lame ball must be heavier than the other ones)
-          if 3 >  4: the lame ball is 3 (same reason)
-          if 3 = 4: the lame ball is 5 (only other possibility).
-      if 295 = 463, the lame ball is 1, 7 or 8:
-        weigh 7 and 8: (they are on the same side)
-          if 7 < 8: the lame ball is 7 (the lame ball is lighter)
-          if 7 > 8: the lame ball is 8
-          if 7 = 8: the lame ball is 1
-  if 1234 = 5678:
-    weigh 9A and B1: (1 is not the lame ball)
-       if 9A > B1: weigh 9 and A
-         if 9 > A: the lame ball is 9
-         if 9 < A: the lame ball is A
-         if 9 = A: the lame ball is B
-       if 9A < B1: weigh 9 and A again, just permute the order above (lame ball is A in the first case, 9 in the second)
-       if 9A = B1: the lame ball is C
+Weigh 1234 and 5678:  
+  If 1234 > 5678:  
+    weigh 295 and 463: (we know 9 is not the lame ball)  
+      if 295 > 463, then the lame ball is 2 or 6 (the other balls would be heavier and lighter at the same time considering that 1234 > 5678)  
+        weigh 2 and 1: (1 is not the lame ball)  
+          if 2 = 1: the lame ball is 6  
+          if 2 != 1: the lame ball is 2  
+      if 295 < 463, then the lame ball is 3, 4 or 5:  
+        weigh 3 and 4: (because they are on the same side of the scale)  
+          if 3 < 4: the lame ball is 4 (the lame ball is either 3 or 4, and since 1234 > 5678, the lame ball must be heavier than the other ones)  
+          if 3 >  4: the lame ball is 3 (same reason)  
+          if 3 = 4: the lame ball is 5 (only other possibility).  
+      if 295 = 463, the lame ball is 1, 7 or 8:  
+        weigh 7 and 8: (they are on the same side)  
+          if 7 < 8: the lame ball is 7 (the lame ball is lighter)  
+          if 7 > 8: the lame ball is 8  
+          if 7 = 8: the lame ball is 1  
+  if 1234 = 5678:  
+    weigh 9A and B1: (1 is not the lame ball)  
+       if 9A > B1: weigh 9 and A  
+         if 9 > A: the lame ball is 9  
+         if 9 < A: the lame ball is A  
+         if 9 = A: the lame ball is B  
+       if 9A < B1: weigh 9 and A again, just permute the order above (lame ball is A in the first case, 9 in the second)  
+       if 9A = B1: the lame ball is C  
 `
 Here we are, only 3 weighings without knowing if the ball is lighter or heavier.
