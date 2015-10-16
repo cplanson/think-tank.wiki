@@ -18,6 +18,8 @@ Let `D` the current duration. People are represented using their respective dura
 
 The trick is here to send the fastest people first instead of sending the slowest ones.
 
+Matthieu: Your answer is correct if you have only one torch, which is not said. Then, I say I have two torches, and I cross it in 12 minutes (10 + 7 with one torch, then 1 + 2 with the other one). I win.
+
 ***
 
 ### You have 2 torches. Burning them completely takes one hour. They do not burn at a continuous pace: burning half of a torch does not take 30 mins. How do you measure 45mins using them?
