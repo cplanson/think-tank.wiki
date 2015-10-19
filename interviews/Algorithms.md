@@ -190,3 +190,51 @@ def lazy_computation(a, i)
   lambda { return lazy_computation(a, i, 0, a.length) }
 end
 ```
+
+## Given is an array containing N numbers, which are either 1, 0 or -1. Find out the length of the longest contiguous subsequence going from index i to j, such that A[i]+A[i+1]..+A[j-1]+A[j] == 0.
+
+You should have:
+
+```
+algo([0, 1, -1, -1, 1, 1]) = 5
+algo([0, 1, -1, -1, 1, 1, 0]) = 5
+algo([1, 1, 1, 1]) = 0
+algo([0, -1, -1, 1, -1, 1]) = 4
+algo([-1, 0, -1]) = 1
+```
+
+```ruby
+def find_longest_sequence(a)  
+  sum = a.inject(:+)
+  i = 0
+  j = a.length - 1
+  
+  while sum != 0
+    return 0 if i > j
+      
+    x = a[i]
+    if x == 0 || (x > 0 && sum > 0) || (x < 0 && sum < 0)
+      i += 1
+      sum -= x
+      break if sum == 0
+    end
+    
+    y = a[j]
+    if y == 0 || (y > 0 && sum > 0) || (y < 0 && sum < 0)
+      j -= 1
+      sum -= y
+    end
+  end
+  
+  # Capture as many zeros as possible to extend the length
+  while i > 0 && a[i - 1] == 0
+    i -= 1
+  end
+  
+  while j < (a.length - 1) && a[j + 1] == 0
+    j += 1
+  end
+  
+  j - i + 1
+end
+```
