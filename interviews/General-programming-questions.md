@@ -27,3 +27,9 @@ I guess the answer is not so bad, compared to the question =) .
 
 > Matthieu: I would say, it's not really clear what is meant here. It depends on the language, I guess. Some languages surely don't have such things as weak variables. In C or C++, it does not really exist, but there exists weak symbols. You could say this is the same, but it is not. Talking about symbols clearly says we are dealing with a linking problem, which is exactly what a weak symbol is: a symbol that can be erased by another, strong symbol of the same name. Moreover, it can be something else than the name of a variable (a function name for example).
 There may exist a concept of weak variables in some languages, but I am not sure there is a consensus on what it is. There could be a difference in different languages about what is a weak variable if such a thing exists in some.
+
+## Regarding structures
+
+* Explain the differences between an array and a linked list. Oppose some operations which have different complexities.
+* How does a hash map work? How would you design a distributed hash map?
+* What is a heap? Write algorithms for findMin / popMin and push from a min binary heap.
