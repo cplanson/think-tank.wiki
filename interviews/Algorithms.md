@@ -165,3 +165,28 @@ def parse_tree(string)
   tree
 end
 ```
+
+## Given is an array containing N numbers, A[0], A[1], ... A[N-1]. Compute the  array B of length N, such that B[i] = A[0]\*A[1]\*...A[i-1]\*A[i+1]...\*A[N-1]. Algorithm should work in time  O(N), memory O(N) and can't use division.
+
+Solution using functional/lazy programming. Generating the array is O(n)/O(n) but the first access to any element is O(n) as well.
+
+```ruby
+def my_algo(a)
+  b = []
+  a.each_with_index do |e, i|
+    b << lazy_computation a, i
+  end
+  
+  b
+end
+
+def lazy_computation(a, i)
+  def lazy_computation_aux(a, i, j, n)
+    return 1 if j == n
+    return lazy_computation(a, i, j + 1, n) if j == i
+    a[i] * lazy_computation(a, i, j + 1, n)
+  end
+  
+  lambda { return lazy_computation(a, i, 0, a.length) }
+end
+```
