@@ -97,6 +97,8 @@ Here is the trick: if a number does not show up `tmp_length/2` in the current su
 
 ## You have an integer array. It includes both positive and negative numbers. Return the sub-array with the greatest sum.
 
+**TODO: the algo below does not work. I have a solution I will write asap.**
+
 ```ruby
 def biggest_sum(a) 
     max = 0
