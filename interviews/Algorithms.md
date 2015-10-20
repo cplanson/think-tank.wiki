@@ -184,7 +184,7 @@ end
 # This algorithm does not support an array full of negative integers.
 # However, further to the wordings above, we assume there is at least
 # a single integer.
-def biggest_sum(source)
+def greatest_sum(source)
   max_edge = 0
   start_index = 0 # Start index of the longest sub-array
   end_index = 0
