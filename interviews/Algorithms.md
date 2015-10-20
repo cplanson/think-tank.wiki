@@ -61,7 +61,7 @@ def pow(x, y)
 end
 ```
 
-## Suppose you have a stream. Only integers show up from that stream. This stream is duper long. You know there is a number appearing more than N/2, with N the size of that stream. Provide an algorithm that returns what this number is.
+## Suppose you have a stream. Only integers show up from that stream. This stream is super duper long. You know there is a number appearing more than N/2, with N the size of that stream. Provide an algorithm that returns what this number is.
 
 We also assume the following:
 
@@ -95,36 +95,168 @@ end
 
 Here is the trick: if a number does not show up `tmp_length/2` in the current substring, it is not a candidate anymore. 
 
-## You have an integer array. It includes both positive and negative numbers. Return the sub-array with the greatest sum.
+## Given is an integer array, including both positive and negative numbers. Return the sub-array with the greatest sum.
 
-**TODO: the algo below does not work. I have a solution I will write asap.**
+To test your algorithm:
+
+```
+algo([20, -50, 40]) = [40]
+algo([3, -20, 40, -30, 15, 17]) = [40, -30, 15, 17]
+algo([22, -2, 3, -20, 40, -30, 15, 17]) = [22, -2, 3, -20, 40, -30, 15, 17]
+```
+
+The algorithm below proceeds as following: we collect all the sub-arrays having only positive integers. Then, we try to join them to see if, despite of negative integer sub-arrays, the sum is greater than before. 
+
+To avoid browsing the array several times, the algo relies on a graph and updates it step by step, in order to return instantly the expected sub-array. 
 
 ```ruby
-def biggest_sum(a) 
-    max = 0
-    outcome = []
-    sum = 0
-    tmp = []
-    
-    a.each |e|
-      if e < 0
-        if max < sum
-          max = sum
-          outcome = tmp
-        end
+# Trims negative elements (before/after)
+def trim_negative(a)
+  has_trimmed_start = false
+  outcome = []
+  # A recursive anonymous function would be a better solution
+  # but Ruby does not support them
+  tmp = []  
+
+  a.each do |e|
+    if has_trimmed_start
+      if e >= 0
+        tmp.each { |x| outcome << x }
         tmp = []
-        sum = 0
+        outcome << e
       else
-        sum += e
         tmp << e
       end
+    else
+      if e >= 0
+        has_trimmed_start = true
+        outcome << e
+      end
     end
-    
-    outcome
+  end
+
+  outcome 
+end  
+
+# This algorithm needs a couple of structures
+class Vertex
+  attr_accessor :start_index
+  attr_accessor :end_index
+  attr_accessor :value
+
+  def initialize(start_index = 0)
+    @start_index = start_index
+    @value = 0
+  end
+end
+
+class Edge
+  attr_accessor :source
+  attr_accessor :dest
+  attr_accessor :value
+
+  def initialize(source, dest, value)
+    @source = source
+    @dest = dest
+    @value = value
+  end
+end
+
+class Graph
+  def initialize
+    @vertices = []
+    @edges = []
+  end
+
+  def each_vertex(&f)
+    @vertices.each { |v| f.call(v) }
+  end
+
+  def add_vertex(v)
+    @vertices << v
+  end
+
+  def add_edge(e)
+    @edges << e
+  end
+end
+
+# This algorithm does not support an array full of negative integers.
+# However, further to the wordings above, we assume there is at least
+# a single integer.
+def biggest_sum(source)
+  max_edge = 0
+  start_index = 0 # Start index of the longest sub-array
+  end_index = 0
+  # dist is similar to the one from Djikstra's algorithm
+  # It denotes the distance from any vertex to the latest visited one
+  dist = {}
+  a = trim_negative source
+  first_positive = true
+  first_negative = true
+  current_vertex = nil
+  current_transition = 0
+  graph = Graph.new
+
+  # Connects current vertex to all the other ones
+  add_new_edges = Proc.new do
+    graph.each_vertex do |v|
+      edge = nil
+      if v == current_vertex
+        edge = Edge.new v, v, v.value
+      else
+        value = dist[v] + current_transition + current_vertex.value
+        edge = Edge.new v, current_vertex, value
+        dist[v] = value # Update current distance
+      end
+
+      graph.add_edge edge
+
+      if max_edge < edge.value
+        max_edge = edge.value
+        start_index = v.start_index
+        end_index = current_vertex.end_index
+      end
+    end
+  end
+
+  a.each_with_index do |e, i|
+    if e >= 0
+      if first_positive
+        # Starting a new positive integer sub-array
+        first_positive = false
+        first_negative = true
+        current_vertex = Vertex.new i
+        dist[current_vertex] = 0
+        graph.add_vertex current_vertex
+      end
+
+      current_vertex.value += e
+    else
+      if first_negative
+        # Starting a new negative integer sub-array
+        first_positive = true
+        first_negative = false
+        current_vertex.end_index = i - 1
+        dist[current_vertex] = current_vertex.value
+        # All the details about the current vertex have been collected
+        # Hence, update the graph
+        add_new_edges.call()
+        current_transition = 0
+      end
+
+      current_transition += e
+    end
+  end
+
+  current_vertex.end_index = a.length - 1
+  add_new_edges.call() # Do not forget last call
+
+  a.slice start_index, (end_index - start_index + 1)
 end
 ```
 
-## How do you store an integer tree into a string? Provide the parsing algorithm as well. Any node in this tree has n children.
+## How do you store an integer tree into a string? Provide the parsing algorithm as well. Any node has n children.
 
 JSON or XML are viable answers. However, you can streamline the outcome.
 
