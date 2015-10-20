@@ -4,7 +4,7 @@ Fill the 5L bottle completely. Pour it into the 3L one. Throw the content of the
 
 ***
 
-### You have a bridge in the darkness with 4 people. To cross it, you must use a torch, and you have only a single one. Those people take different time (1, 2, 7 and 10 mins) for crossing the gap. The bridge can only support 2 people max. If 2 people cross in the same time, the duration of the journey is the one of the slowest person. Compute the needed minimum time these people need for crossing this bridge.
+### You have a bridge in the darkness with 4 people. To cross it, you must use a torch, and you have only a single one. Those people take different time (1, 2, 7 and 10 mins) for crossing the gap. The bridge can only support 2 people max. If 2 people cross in the same time, the duration of the journey is the one of the slowest person. Compute the needed minimum time these people need for crossing the bridge.
 
 Let `D` the current duration. People are represented using their respective duration.
 
