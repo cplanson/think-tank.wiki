@@ -204,6 +204,7 @@ algo([1, 1, 1, 1]) = 0
 algo([0, -1, -1, 1, -1, 1]) = 4
 algo([-1, 0, -1]) = 1
 ```
+The algorithm below reduces the size of the sub-array step by step until the sum is 0. Then, it captures any nearby zero, in order to get the greatest length.
 
 ```ruby
 def find_longest_sequence(a)  
