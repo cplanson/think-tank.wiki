@@ -374,7 +374,7 @@ def find_longest_sequence(a)
 end
 ```
 
-## Write a random number generator
+## Writing a random number generator
 
 ## Merging sorted arrays
 
@@ -435,3 +435,41 @@ end
 ## User friendly numbers
 
 ## Generating plate number combinations
+
+A Californian plate number has 7 characters which are from the same set including any letter and any number. Write a function which generates any combination.
+
+```ruby
+def build_string(set, cursor_list)
+  cursor_list.reduce("") { |s, e| s + set[e] }
+end
+
+def increment_cursor_list(list, max)
+  def aux(list, max, i)
+    if i < 0
+      return true
+    else
+      e = list[i]
+      if e + 1 == max
+        list[i] = 0
+        return aux(list, max, i - 1)
+      else
+        list[i] = e + 1
+        return false
+      end
+    end
+  end
+
+  aux(list, max, list.length - 1)
+end
+
+def generate_combinations(set, length)
+  cursor_list = (0...length).to_a.reduce([]) { |acc, e| acc + [0] }
+  s = set.length
+  outcome = ""
+
+  while true
+      outcome += build_string(set, cursor_list) + ";"
+      return outcome if increment_cursor_list(cursor_list, s)
+  end
+end
+```
