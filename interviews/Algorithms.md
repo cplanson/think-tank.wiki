@@ -373,3 +373,65 @@ def find_longest_sequence(a)
   j - i + 1
 end
 ```
+
+## Write a random number generator
+
+## Merging sorted arrays
+
+You have two sorted arrays. Merge into a single sorted array. Once done, the final array should not contain any duplicate.
+
+```ruby
+def merge_arrays(a, b)
+  outcome = []
+  i = 0
+  j = 0
+  s1 = a.length
+  s2 = b.length
+  last = nil
+
+  while i < s1 && j < s2
+    e = a[i]
+    f = b[j]
+
+    if e < f
+      if e != last
+        outcome << e
+        last = e
+      end
+
+      i += 1
+    else
+      if f != last
+        outcome << f
+        last = f
+      end
+
+      j += 1
+    end
+  end
+
+  while i < s1
+    e = a[i]
+    if e != last
+      outcome << e
+      last = e
+    end
+    i += 1
+  end
+
+  while j < s2
+    f = b[j]
+    if f != last
+      outcome << f
+      last = f
+    end
+    j += 1
+  end
+
+  outcome
+end
+```
+
+## User friendly numbers
+
+## Generating plate number combinations

@@ -23,10 +23,9 @@ I guess the answer is not so bad, compared to the question =) .
 
 > Matthieu: They are both 3 letter-acronyms, but the first two letters are not the same. TCP begins with "TC" whereas UDP begins with "UD". They both end with "P", like in "Peter" or "Probably not the expected answer".
 
-## What is a weak variable?
+## What is a weak reference?
 
-> Matthieu: I would say, it's not really clear what is meant here. It depends on the language, I guess. Some languages surely don't have such things as weak variables. In C or C++, it does not really exist, but there exists weak symbols. You could say this is the same, but it is not. Talking about symbols clearly says we are dealing with a linking problem, which is exactly what a weak symbol is: a symbol that can be erased by another, strong symbol of the same name. Moreover, it can be something else than the name of a variable (a function name for example).
-There may exist a concept of weak variables in some languages, but I am not sure there is a consensus on what it is. There could be a difference in different languages about what is a weak variable if such a thing exists in some.
+In languages such as Java or Swift.
 
 ## Regarding structures
 
