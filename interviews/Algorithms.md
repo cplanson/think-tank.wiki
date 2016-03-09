@@ -376,6 +376,9 @@ end
 
 ## Writing a random number generator
 
+* [https://en.wikipedia.org/wiki/Random_number_generation#Computational_methods](https://en.wikipedia.org/wiki/Random_number_generation#Computational_methods)
+* [https://en.wikipedia.org/wiki/Pseudorandom_number_generator](https://en.wikipedia.org/wiki/Pseudorandom_number_generator)
+
 ## Merging sorted arrays
 
 You have two sorted arrays. Merge into a single sorted array. Once done, the final array should not contain any duplicate.
