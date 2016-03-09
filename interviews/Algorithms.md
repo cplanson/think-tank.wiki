@@ -434,6 +434,85 @@ end
 
 ## User friendly numbers
 
+Write a function that returns a user friendly version of any integer. For example, using `123,456` as an input returns `one hundred twenty three thousands four hundreds fifty six`.
+
+```ruby
+$numbers = ["one", "two", "three", "four", "five", "six", "seven", "height", "nine"]
+$tenth = ["twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]
+$specials = ["ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"]
+
+
+def get_power(i)
+  return "billions" if i > 9
+  return "millions" if i > 6
+  return "thousands" if i > 3
+  return ""
+end
+
+def get_number(e)
+  $numbers[e - 1]
+end
+
+def get_tenth(e)
+  $tenth[e - 2] + " "
+end
+
+def get_special_tenth(e)
+  $specials[e] + " "
+end
+
+def build_packet(buff)
+  (buff.length...3).to_a.each { |e| buff.unshift 0 }
+  outcome = ""
+  special_tenth = false
+
+  if buff[0] != 0
+    outcome += "#{get_number(buff[0])} hundreds "
+  end
+  if buff[1] != 0
+    if buff[1] == 1
+      outcome += get_special_tenth(buff[2])
+      special_tenth = true
+    else
+      outcome += get_tenth(buff[1])
+    end
+  end
+  if buff[2] != 0 && !special_tenth
+    outcome += get_number(buff[2]) + " "
+  end
+
+  outcome
+end
+
+def user_friendly_number(n)
+  v = n
+  buff = []
+  i = 0
+  outcome = ""
+
+  while v > 0
+    e = v % 10
+    buff.unshift e
+    i += 1
+    if i % 3 == 0
+      outcome = build_packet(buff) + get_power(i) + " " + outcome
+      buff = []
+    end
+    v = (v - e) / 10
+  end
+
+  if i % 3 != 0
+    outcome = build_packet(buff) + get_power(i) + " " + outcome
+  end
+
+  return outcome
+end
+
+puts "123 - " + user_friendly_number(123)
+puts "123456 - " + user_friendly_number(123456)
+puts "12345 - " + user_friendly_number(12345)
+```
+
 ## Generating plate number combinations
 
 A Californian plate number has 7 characters which are from the same set including any letter and any number. Write a function which generates any combination.
