@@ -15,10 +15,6 @@
 * [[Introduction à Vagrant]]
 * [[MEAN Stack]]
 
-## Exercices
-
-* [[Perfect Bits]]
-
 ## Interviews
 
 * [[General programming questions]]
