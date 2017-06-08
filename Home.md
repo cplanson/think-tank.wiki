@@ -29,9 +29,6 @@ Merci d'essayer de garder les articles propres et clairs !
 * [[Introduction à Vagrant]] - Une introduction à la solution Vagrant
 * [[MEAN Stack]] - Un tutoriel complet sur les solutions de la stack MEAN
 
-## Exercices
-* [[Perfect Bits]] - Un exercice proposé par acadet
-
 ## Interviews
 
 > Helping you preparing your interviews.
